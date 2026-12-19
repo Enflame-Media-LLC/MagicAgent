@@ -34,7 +34,7 @@ jobs:
     #   - https://gh.io/using-larger-runners (GitHub.com only)
     # Consider using larger runners or machines with greater resources for possible analysis time improvements.
     needs: runner-pool
-    runs-on: ${{ (matrix.language == 'swift' && 'blacksmith-6vcpu-macos-latest') || fromJSON(needs.runner-pool.outputs.labels) }}
+    runs-on: ${{ (matrix.language == 'swift' && (contains(needs.runner-pool.outputs.labels, 'blacksmith-') && 'blacksmith-6vcpu-macos-latest' || 'macos-latest')) || fromJSON(needs.runner-pool.outputs.labels) }}
     permissions:
       # required for all workflows
       security-events: write
