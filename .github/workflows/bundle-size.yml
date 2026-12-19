@@ -40,7 +40,10 @@ concurrency:
 jobs:
   bundle-size:
     name: Analyze Bundle Size
-    runs-on: ${{ vars.BLACKSMITH_UNAVAILABLE == 'true' && 'ubuntu-latest' || 'blacksmith-4vcpu-ubuntu-2404' }}
+    runs-on: >-
+      ${{ ((github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository) || vars.BLACKSMITH_UNAVAILABLE == 'true')
+          && 'ubuntu-latest'
+          || 'blacksmith-4vcpu-ubuntu-2404' }}
     timeout-minutes: 20
     # Run on PRs only (push to main handled by update-baseline job)
     if: github.event_name == 'pull_request'
@@ -191,7 +194,10 @@ jobs:
   # Job to update baseline on main branch merges
   update-baseline:
     name: Update Baseline
-    runs-on: ${{ vars.BLACKSMITH_UNAVAILABLE == 'true' && 'ubuntu-latest' || 'blacksmith-4vcpu-ubuntu-2404' }}
+    runs-on: >-
+      ${{ ((github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository) || vars.BLACKSMITH_UNAVAILABLE == 'true')
+          && 'ubuntu-latest'
+          || 'blacksmith-4vcpu-ubuntu-2404' }}
     timeout-minutes: 15
     if: github.event_name == 'push'
 
