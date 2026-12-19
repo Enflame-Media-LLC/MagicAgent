@@ -21,7 +21,10 @@ on:
 jobs:
   validate-shared-types:
     name: Validate Cross-Project Types
-    runs-on: blacksmith-4vcpu-ubuntu-2404
+    runs-on: >-
+      ${{ ((github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository) || vars.BLACKSMITH_UNAVAILABLE == 'true')
+          && 'ubuntu-latest'
+          || 'blacksmith-4vcpu-ubuntu-2404' }}
     timeout-minutes: 15
 
     steps:
