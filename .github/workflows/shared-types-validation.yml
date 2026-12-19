@@ -19,9 +19,16 @@ on:
       - 'packages/@magic-agent/protocol/**'
 
 jobs:
+  runner-pool:
+    permissions: {}
+    uses: ./.github/workflows/runner-pool.yml
+    with:
+      isolated: ${{ vars.ISOLATED_RUNNERS == 'true' }}
+
   validate-shared-types:
     name: Validate Cross-Project Types
-    runs-on: blacksmith-4vcpu-ubuntu-2404
+    needs: runner-pool
+    runs-on: ${{ fromJSON(needs.runner-pool.outputs.labels) }}
     timeout-minutes: 15
 
     steps:
