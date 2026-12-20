@@ -6,7 +6,6 @@ name: Shared Types Validation
 
 permissions:
   contents: read
-  actions: write
 
 on:
   push:
@@ -21,7 +20,7 @@ on:
 jobs:
   runner-pool:
     permissions:
-      actions: write
+      actions: read
     uses: ./.github/workflows/runner-pool.yml
 
   validate-shared-types:
