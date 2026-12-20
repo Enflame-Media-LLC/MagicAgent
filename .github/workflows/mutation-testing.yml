@@ -40,12 +40,15 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  runner-pool:
+    permissions:
+      actions: read
+    uses: ./.github/workflows/runner-pool.yml
+
   mutation-test:
     name: Mutation Testing (Workers)
-    runs-on: >-
-      ${{ ((github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository) || vars.BLACKSMITH_UNAVAILABLE == 'true')
-          && 'ubuntu-latest'
-          || 'blacksmith-4vcpu-ubuntu-2404' }}
+    needs: runner-pool
+    runs-on: ${{ fromJSON(needs.runner-pool.outputs.labels) }}
     timeout-minutes: 60
     defaults:
       run:
