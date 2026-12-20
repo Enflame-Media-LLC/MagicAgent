@@ -41,10 +41,9 @@ concurrency:
 
 jobs:
   runner-pool:
-    permissions: {}
+    permissions:
+      actions: write
     uses: ./.github/workflows/runner-pool.yml
-    with:
-      isolated: ${{ vars.ISOLATED_RUNNERS == 'true' }}
 
   mutation-test:
     name: Mutation Testing (Workers)
