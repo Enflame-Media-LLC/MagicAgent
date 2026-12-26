@@ -3,7 +3,7 @@
  */
 
 import { describe, it, expect } from 'vite-plus/test'
-import plist from 'plist'
+import * as plist from 'plist'
 import os from 'os'
 
 describe('macOS LaunchDaemon plist generation', () => {

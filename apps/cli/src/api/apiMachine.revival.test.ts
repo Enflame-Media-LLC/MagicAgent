@@ -939,8 +939,9 @@ describe('ApiMachineClient Session Revival', () => {
 
             // Should have succeeded after waiting for handler
             expect(result).toBe(successResponse);
-            // Should have polled for handler readiness
-            expect(statusCallCount).toBeGreaterThan(1);
+            // HAP-952: readiness is now polled by re-attempting the RPC itself
+            // (not getSessionStatus), so the request is retried after revival
+            expect(callCount).toBeGreaterThan(1);
         });
     });
 });

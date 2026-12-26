@@ -1,4 +1,16 @@
+import { createRequire } from "node:module";
 import { defineConfig } from "vite-plus";
+import * as compilerSfc from "vue/compiler-sfc";
+
+// vue/compiler-sfc resolves imported prop types (e.g. reka-ui) through the
+// classic TypeScript API, which typescript@7 (tsgo) no longer ships. Point the
+// SFC compiler at the aliased typescript@6 install instead.
+const nodeRequire = createRequire(import.meta.url);
+compilerSfc.registerTS(() => nodeRequire("typescript6"));
+// vite-plus-core is a fork of vite, so its Plugin type identity differs from
+// the npm `vite` types that third-party plugins compile against. The plugins
+// are runtime-compatible; cast through the core's own PluginOption type.
+import type { PluginOption } from "@voidzero-dev/vite-plus-core";
 import vue from "@vitejs/plugin-vue";
 import { cloudflare } from "@cloudflare/vite-plugin";
 import tailwindcss from "@tailwindcss/vite";
@@ -69,7 +81,7 @@ const isTest = process.env["VITEST"] === "true" || process.env["NODE_ENV"] === "
  * Excluded during test runs to avoid resolve.external conflicts.
  * See WORKAROUND note above for details.
  */
-const buildPlugins = isTest
+const buildPlugins = (isTest
   ? []
   : [
       cloudflare(),
@@ -167,10 +179,12 @@ const buildPlugins = isTest
           enabled: false, // Disable in dev to avoid caching issues
         },
       }),
-    ];
+    ]) as unknown as PluginOption[];
+
+const basePlugins = [vue(), tailwindcss()] as unknown as PluginOption[];
 
 export default defineConfig({
-  plugins: [vue(), tailwindcss(), ...buildPlugins],
+  plugins: [...basePlugins, ...buildPlugins],
   resolve: {
     alias: {
       "@": fileURLToPath(new URL("./src", import.meta.url)),

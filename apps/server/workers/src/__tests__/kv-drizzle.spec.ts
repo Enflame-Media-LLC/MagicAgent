@@ -158,7 +158,7 @@ describe('KV Routes with Drizzle Mocking', () => {
 
         it('should return 404 for key with null value (soft deleted)', async () => {
             // Mock findFirst to return an item with null value
-            drizzleMock.mockDb.query.userKVStores.findFirst = vi.fn().mockResolvedValue({
+            drizzleMock.mockDb._query.userKVStores.findFirst = vi.fn().mockResolvedValue({
                 id: 'kv-deleted',
                 accountId: TEST_USER_ID,
                 key: 'deleted-key',
@@ -204,7 +204,7 @@ describe('KV Routes with Drizzle Mocking', () => {
 
         it('should handle database errors gracefully', async () => {
             // Make the query throw an error
-            drizzleMock.mockDb.query.userKVStores.findFirst = vi
+            drizzleMock.mockDb._query.userKVStores.findFirst = vi
                 .fn()
                 .mockRejectedValue(new Error('Database connection failed'));
 
@@ -444,7 +444,7 @@ describe('KV Routes with Drizzle Mocking', () => {
         it('should filter out keys with null values', async () => {
             // Mock findMany to return items with mixed null/non-null values
             // The route handler filters out null values after fetching
-            drizzleMock.mockDb.query.userKVStores.findMany = vi.fn().mockResolvedValue([
+            drizzleMock.mockDb._query.userKVStores.findMany = vi.fn().mockResolvedValue([
                 {
                     id: 'kv-active',
                     accountId: TEST_USER_ID,
@@ -493,7 +493,7 @@ describe('KV Routes with Drizzle Mocking', () => {
         });
 
         it('should handle database errors gracefully', async () => {
-            drizzleMock.mockDb.query.userKVStores.findMany = vi
+            drizzleMock.mockDb._query.userKVStores.findMany = vi
                 .fn()
                 .mockRejectedValue(new Error('Database error'));
 
@@ -589,7 +589,7 @@ describe('KV Routes with Drizzle Mocking', () => {
             it('should allow creating key that was soft-deleted (value is null)', async () => {
                 // Mock findMany to return a soft-deleted item (value is null)
                 // The route allows version=-1 when existing.value === null
-                drizzleMock.mockDb.query.userKVStores.findMany = vi.fn().mockResolvedValue([
+                drizzleMock.mockDb._query.userKVStores.findMany = vi.fn().mockResolvedValue([
                     {
                         id: 'kv-deleted',
                         accountId: TEST_USER_ID,
@@ -855,7 +855,7 @@ describe('KV Routes with Drizzle Mocking', () => {
         // -----------------------------------------------------------------------
         describe('Error handling', () => {
             it('should handle database errors gracefully', async () => {
-                drizzleMock.mockDb.query.userKVStores.findMany = vi
+                drizzleMock.mockDb._query.userKVStores.findMany = vi
                     .fn()
                     .mockRejectedValue(new Error('Database error'));
 
@@ -950,7 +950,7 @@ describe('KV Routes with Drizzle Mocking', () => {
         });
 
         it('should handle item with empty buffer value in bulk get', async () => {
-            drizzleMock.mockDb.query.userKVStores.findMany = vi.fn().mockResolvedValue([
+            drizzleMock.mockDb._query.userKVStores.findMany = vi.fn().mockResolvedValue([
                 {
                     id: 'kv-empty',
                     accountId: TEST_USER_ID,
@@ -975,7 +975,7 @@ describe('KV Routes with Drizzle Mocking', () => {
         });
 
         it('should handle undefined value in bulk get (falsy branch)', async () => {
-            drizzleMock.mockDb.query.userKVStores.findMany = vi.fn().mockResolvedValue([
+            drizzleMock.mockDb._query.userKVStores.findMany = vi.fn().mockResolvedValue([
                 {
                     id: 'kv-undef',
                     accountId: TEST_USER_ID,
@@ -1005,7 +1005,7 @@ describe('KV Routes with Drizzle Mocking', () => {
             // This requires existing.value !== null (to enter the conflict block)
             // but existing.value to be falsy (to hit the : null branch)
             // undefined !== null is TRUE, and undefined is falsy
-            drizzleMock.mockDb.query.userKVStores.findMany = vi.fn().mockResolvedValue([
+            drizzleMock.mockDb._query.userKVStores.findMany = vi.fn().mockResolvedValue([
                 {
                     id: 'kv-existing',
                     accountId: TEST_USER_ID,

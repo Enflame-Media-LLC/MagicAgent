@@ -110,7 +110,7 @@ usageRoutes.openapi(queryUsageRoute, async (c) => {
     try {
         // If sessionId provided, verify it belongs to the user
         if (sessionId) {
-            const session = await db.query.sessions.findFirst({
+            const session = await db._query.sessions.findFirst({
                 where: (sessions, { eq, and }) =>
                     and(eq(sessions.id, sessionId), eq(sessions.accountId, userId)),
             });

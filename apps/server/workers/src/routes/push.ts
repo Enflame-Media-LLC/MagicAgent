@@ -95,7 +95,7 @@ pushRoutes.openapi(registerPushTokenRoute, async (c) => {
 
     try {
         // Check if token already exists for this user
-        const existing = await db.query.accountPushTokens.findFirst({
+        const existing = await db._query.accountPushTokens.findFirst({
             where: (tokens, { eq, and }) =>
                 and(eq(tokens.accountId, userId), eq(tokens.token, token)),
         });

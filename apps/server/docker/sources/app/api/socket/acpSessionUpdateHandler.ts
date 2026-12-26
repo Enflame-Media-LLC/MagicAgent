@@ -1,8 +1,11 @@
 import { Socket } from "socket.io";
+import { ApiEphemeralAcpSessionCommandSchema } from "@magic-agent/protocol";
 import { buildAcpSessionUpdateEphemeral, buildAcpPermissionRequestEphemeral, ClientConnection, eventRouter, type EphemeralPayload } from "@/app/events/eventRouter";
 import { activityCache } from "@/app/presence/sessionCache";
 import { log } from "@/utils/log";
 import { websocketEventsCounter } from "@/app/monitoring/metrics2";
+
+const AcpSessionCommandEnum = ApiEphemeralAcpSessionCommandSchema.shape.command;
 
 /**
  * HAP-1036: Handler for ACP session update relay.
@@ -152,6 +155,11 @@ export function acpSessionUpdateHandler(userId: string, socket: Socket, connecti
                 return;
             }
 
+            const commandResult = AcpSessionCommandEnum.safeParse(command);
+            if (!commandResult.success) {
+                return;
+            }
+
             const isValid = await activityCache.isSessionValid(sid, userId);
             if (!isValid) {
                 return;
@@ -164,7 +172,7 @@ export function acpSessionUpdateHandler(userId: string, socket: Socket, connecti
                 payload: {
                     type: 'acp-session-command',
                     sid,
-                    command,
+                    command: commandResult.data,
                     payload,
                     requestId,
                 },
@@ -191,6 +199,11 @@ export function acpSessionUpdateHandler(userId: string, socket: Socket, connecti
                 return;
             }
 
+            const commandResult = AcpSessionCommandEnum.safeParse(command);
+            if (!commandResult.success) {
+                return;
+            }
+
             const isValid = await activityCache.isSessionValid(sid, userId);
             if (!isValid) {
                 return;
@@ -202,7 +215,7 @@ export function acpSessionUpdateHandler(userId: string, socket: Socket, connecti
                 payload: {
                     type: 'acp-session-command-response',
                     sid,
-                    command,
+                    command: commandResult.data,
                     payload,
                     requestId,
                     success,

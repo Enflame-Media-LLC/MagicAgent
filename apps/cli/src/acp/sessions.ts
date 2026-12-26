@@ -261,7 +261,7 @@ export class SessionManager {
         logger.info(`[SessionManager] Resuming session: ${sessionId}`);
 
         const rawResponse = await this.transport.request(
-            (conn) => conn.unstable_resumeSession({ sessionId, cwd, mcpServers }),
+            (conn) => conn.resumeSession({ sessionId, cwd, mcpServers }),
         );
 
         const parseResult = AcpResumeSessionResponseSchema.safeParse(rawResponse);
@@ -415,7 +415,7 @@ export class SessionManager {
         logger.info(`[SessionManager] Setting model '${modelId}' on session: ${sessionId}`);
 
         await this.transport.request(
-            (conn) => conn.unstable_setSessionModel({ sessionId, modelId }),
+            (conn) => conn.request('session/set_model', { sessionId, modelId }),
         );
 
         // Update tracked model in session state
@@ -450,7 +450,7 @@ export class SessionManager {
         logger.info('[SessionManager] Listing sessions');
 
         const rawResponse = await this.transport.request(
-            (conn) => conn.unstable_listSessions({
+            (conn) => conn.listSessions({
                 cursor: params.cursor ?? null,
                 cwd: params.cwd ?? null,
             }),

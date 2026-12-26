@@ -480,7 +480,7 @@ describe('Push Token Routes with Drizzle Mocking', () => {
 
         it('should handle database errors gracefully', async () => {
             // Make the mock throw an error
-            vi.spyOn(drizzleMock.mockDb.query.accountPushTokens, 'findFirst').mockRejectedValueOnce(
+            vi.spyOn(drizzleMock.mockDb._query.accountPushTokens, 'findFirst').mockRejectedValueOnce(
                 new Error('Database connection failed')
             );
 

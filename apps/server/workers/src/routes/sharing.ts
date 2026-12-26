@@ -138,7 +138,7 @@ async function verifySessionOwnership(
     sessionId: string,
     userId: string
 ): Promise<{ error?: string; session?: typeof schema.sessions.$inferSelect }> {
-    const session = await db.query.sessions.findFirst({
+    const session = await db._query.sessions.findFirst({
         where: (sessions, { eq, and }) =>
             and(eq(sessions.id, sessionId), eq(sessions.accountId, userId)),
     });
@@ -235,7 +235,7 @@ async function getUserEmail(
     userId: string
 ): Promise<string | null> {
     // Get the user's account with GitHub connection
-    const account = await db.query.accounts.findFirst({
+    const account = await db._query.accounts.findFirst({
         where: (accounts, { eq }) => eq(accounts.id, userId),
         with: {
             githubUser: true,
@@ -272,7 +272,7 @@ async function getInviterDisplayName(
     db: ReturnType<typeof getDb>,
     userId: string
 ): Promise<string> {
-    const account = await db.query.accounts.findFirst({
+    const account = await db._query.accounts.findFirst({
         where: (accounts, { eq }) => eq(accounts.id, userId),
     });
 
@@ -434,7 +434,7 @@ sharingRoutes.openapi(getSharingSettingsRoute, async (c) => {
     // Get user profiles for shares
     const shareEntries = await Promise.all(
         shares.map(async (share) => {
-            const user = await db.query.accounts.findFirst({
+            const user = await db._query.accounts.findFirst({
                 where: (accounts, { eq }) => eq(accounts.id, share.userId),
             });
             return {
@@ -456,7 +456,7 @@ sharingRoutes.openapi(getSharingSettingsRoute, async (c) => {
     );
 
     // Get URL sharing config
-    const urlConfig = await db.query.sessionShareUrls.findFirst({
+    const urlConfig = await db._query.sessionShareUrls.findFirst({
         where: (urls, { eq }) => eq(urls.sessionId, sessionId),
     });
 
@@ -558,7 +558,7 @@ sharingRoutes.openapi(addShareRoute, async (c) => {
     // Handle share with existing user
     if (body.userId) {
         // Check if user exists
-        const targetUser = await db.query.accounts.findFirst({
+        const targetUser = await db._query.accounts.findFirst({
             where: (accounts, { eq }) => eq(accounts.id, body.userId!),
         });
 
@@ -567,7 +567,7 @@ sharingRoutes.openapi(addShareRoute, async (c) => {
         }
 
         // Check if already shared
-        const existing = await db.query.sessionShares.findFirst({
+        const existing = await db._query.sessionShares.findFirst({
             where: (shares, { eq, and }) =>
                 and(eq(shares.sessionId, sessionId), eq(shares.userId, body.userId!)),
         });
@@ -629,7 +629,7 @@ sharingRoutes.openapi(addShareRoute, async (c) => {
         }
 
         // Check if invitation already exists (using normalized email to prevent duplicates)
-        const existing = await db.query.sessionShareInvitations.findFirst({
+        const existing = await db._query.sessionShareInvitations.findFirst({
             where: (invs, { eq, and }) =>
                 and(
                     eq(invs.sessionId, sessionId),
@@ -763,7 +763,7 @@ sharingRoutes.openapi(updateShareRoute, async (c) => {
     }
 
     // Find and update share
-    const share = await db.query.sessionShares.findFirst({
+    const share = await db._query.sessionShares.findFirst({
         where: (shares, { eq, and }) =>
             and(eq(shares.id, shareId), eq(shares.sessionId, sessionId)),
     });
@@ -778,7 +778,7 @@ sharingRoutes.openapi(updateShareRoute, async (c) => {
         .where(eq(schema.sessionShares.id, shareId));
 
     // Get user profile
-    const user = await db.query.accounts.findFirst({
+    const user = await db._query.accounts.findFirst({
         where: (accounts, { eq }) => eq(accounts.id, share.userId),
     });
 
@@ -903,7 +903,7 @@ sharingRoutes.openapi(updateUrlSharingRoute, async (c) => {
     }
 
     // Get existing config
-    const existing = await db.query.sessionShareUrls.findFirst({
+    const existing = await db._query.sessionShareUrls.findFirst({
         where: (urls, { eq }) => eq(urls.sessionId, sessionId),
     });
 
@@ -1009,7 +1009,7 @@ sharingRoutes.openapi(accessSharedSessionRoute, async (c) => {
     const db = getDb(c.env.DB);
 
     // Find share URL config
-    const shareUrl = await db.query.sessionShareUrls.findFirst({
+    const shareUrl = await db._query.sessionShareUrls.findFirst({
         where: (urls, { eq }) => eq(urls.token, token),
     });
 
@@ -1035,7 +1035,7 @@ sharingRoutes.openapi(accessSharedSessionRoute, async (c) => {
     }
 
     // Get session
-    const session = await db.query.sessions.findFirst({
+    const session = await db._query.sessions.findFirst({
         where: (sessions, { eq }) => eq(sessions.id, shareUrl.sessionId),
     });
 
@@ -1125,7 +1125,7 @@ sharingRoutes.openapi(sendInvitationRoute, async (c) => {
     }
 
     // Check if invitation already exists (using normalized email to prevent duplicates)
-    const existing = await db.query.sessionShareInvitations.findFirst({
+    const existing = await db._query.sessionShareInvitations.findFirst({
         where: (invs, { eq, and }) =>
             and(eq(invs.sessionId, sessionId), eq(invs.email, normalizedEmail), eq(invs.status, 'pending')),
     });
@@ -1291,7 +1291,7 @@ sharingRoutes.openapi(acceptInvitationRoute, async (c) => {
     }
 
     // Find invitation
-    const invitation = await db.query.sessionShareInvitations.findFirst({
+    const invitation = await db._query.sessionShareInvitations.findFirst({
         where: (invs, { eq, and }) => and(eq(invs.token, token), eq(invs.status, 'pending')),
     });
 
@@ -1331,7 +1331,7 @@ sharingRoutes.openapi(acceptInvitationRoute, async (c) => {
     }
 
     // Check if already has access
-    const existing = await db.query.sessionShares.findFirst({
+    const existing = await db._query.sessionShares.findFirst({
         where: (shares, { eq, and }) =>
             and(eq(shares.sessionId, invitation.sessionId), eq(shares.userId, userId)),
     });
@@ -1361,7 +1361,7 @@ sharingRoutes.openapi(acceptInvitationRoute, async (c) => {
         .where(eq(schema.sessionShareInvitations.id, invitation.id));
 
     // Get current user profile
-    const user = await db.query.accounts.findFirst({
+    const user = await db._query.accounts.findFirst({
         where: (accounts, { eq }) => eq(accounts.id, userId),
     });
 

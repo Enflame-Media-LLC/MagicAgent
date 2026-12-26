@@ -90,11 +90,11 @@ accessKeyRoutes.openapi(getAccessKeyRoute, async (c) => {
 
     // Verify session and machine belong to user
     const [session, machine] = await Promise.all([
-        db.query.sessions.findFirst({
+        db._query.sessions.findFirst({
             where: (sessions, { eq, and }) =>
                 and(eq(sessions.id, sessionId), eq(sessions.accountId, userId)),
         }),
-        db.query.machines.findFirst({
+        db._query.machines.findFirst({
             where: (machines, { eq, and }) =>
                 and(eq(machines.id, machineId), eq(machines.accountId, userId)),
         }),
@@ -105,7 +105,7 @@ accessKeyRoutes.openapi(getAccessKeyRoute, async (c) => {
     }
 
     // Get access key
-    const accessKey = await db.query.accessKeys.findFirst({
+    const accessKey = await db._query.accessKeys.findFirst({
         where: (accessKeys, { eq, and }) =>
             and(
                 eq(accessKeys.accountId, userId),
@@ -193,11 +193,11 @@ accessKeyRoutes.openapi(createAccessKeyRoute, async (c) => {
 
     // Verify session and machine belong to user
     const [session, machine] = await Promise.all([
-        db.query.sessions.findFirst({
+        db._query.sessions.findFirst({
             where: (sessions, { eq, and }) =>
                 and(eq(sessions.id, sessionId), eq(sessions.accountId, userId)),
         }),
-        db.query.machines.findFirst({
+        db._query.machines.findFirst({
             where: (machines, { eq, and }) =>
                 and(eq(machines.id, machineId), eq(machines.accountId, userId)),
         }),
@@ -208,7 +208,7 @@ accessKeyRoutes.openapi(createAccessKeyRoute, async (c) => {
     }
 
     // Check if access key already exists
-    const existing = await db.query.accessKeys.findFirst({
+    const existing = await db._query.accessKeys.findFirst({
         where: (accessKeys, { eq, and }) =>
             and(
                 eq(accessKeys.accountId, userId),
@@ -309,7 +309,7 @@ accessKeyRoutes.openapi(updateAccessKeyRoute, async (c) => {
     const db = getDb(c.env.DB);
 
     // Get current access key for version check
-    const currentAccessKey = await db.query.accessKeys.findFirst({
+    const currentAccessKey = await db._query.accessKeys.findFirst({
         where: (accessKeys, { eq, and }) =>
             and(
                 eq(accessKeys.accountId, userId),
@@ -353,7 +353,7 @@ accessKeyRoutes.openapi(updateAccessKeyRoute, async (c) => {
     // Check if update actually happened (version could have changed between checks)
     if (updatedAccessKeys.length === 0) {
         // Re-fetch to get current version
-        const accessKey = await db.query.accessKeys.findFirst({
+        const accessKey = await db._query.accessKeys.findFirst({
             where: (accessKeys, { eq, and }) =>
                 and(
                     eq(accessKeys.accountId, userId),

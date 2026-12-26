@@ -540,6 +540,7 @@ describe('ApiMachineClient Circuit Breaker', () => {
             expect(mockSocket.emitClient).toHaveBeenCalledWith('session-revival-paused', {
                 reason: 'circuit_breaker',
                 remainingMs: expect.any(Number),
+                remainingSeconds: expect.any(Number),
                 resumesAt: clientAny.revivalCooldownUntil,
                 machineId: 'test-machine-id',
             });

@@ -49,7 +49,7 @@ accountRoutes.use('/v1/account', authMiddleware());
 async function getProfileData(userId: string, db: ReturnType<typeof getDb>) {
     // Fetch account (without relational query to avoid D1 json_array bug)
     // See HAP-??? - Drizzle's `with:` generates malformed json_array SQL on D1
-    const account = await db.query.accounts.findFirst({
+    const account = await db._query.accounts.findFirst({
         where: (accounts, { eq }) => eq(accounts.id, userId),
     });
 
@@ -60,13 +60,13 @@ async function getProfileData(userId: string, db: ReturnType<typeof getDb>) {
     // Fetch GitHub user separately if linked
     let githubUser = null;
     if (account.githubUserId) {
-        githubUser = await db.query.githubUsers.findFirst({
+        githubUser = await db._query.githubUsers.findFirst({
             where: (githubUsers, { eq }) => eq(githubUsers.id, account.githubUserId!),
         });
     }
 
     // Fetch connected AI service vendors
-    const tokens = await db.query.serviceAccountTokens.findMany({
+    const tokens = await db._query.serviceAccountTokens.findMany({
         where: (tokens, { eq }) => eq(tokens.accountId, userId),
         columns: {
             vendor: true,
@@ -258,7 +258,7 @@ accountRoutes.openapi(updateAccountRoute, async (c) => {
 
     // Check if username is taken by another user
     if (username) {
-        const existingUser = await db.query.accounts.findFirst({
+        const existingUser = await db._query.accounts.findFirst({
             where: (accounts, { eq, and, ne }) =>
                 and(eq(accounts.username, username), ne(accounts.id, userId)),
         });
@@ -289,7 +289,7 @@ accountRoutes.openapi(updateAccountRoute, async (c) => {
         .where(eq(schema.accounts.id, userId));
 
     // Fetch updated account (without relational query to avoid D1 json_array bug)
-    const account = await db.query.accounts.findFirst({
+    const account = await db._query.accounts.findFirst({
         where: (accounts, { eq }) => eq(accounts.id, userId),
     });
 
@@ -300,13 +300,13 @@ accountRoutes.openapi(updateAccountRoute, async (c) => {
     // Fetch GitHub user separately if linked
     let githubUser = null;
     if (account.githubUserId) {
-        githubUser = await db.query.githubUsers.findFirst({
+        githubUser = await db._query.githubUsers.findFirst({
             where: (githubUsers, { eq }) => eq(githubUsers.id, account.githubUserId!),
         });
     }
 
     // Fetch connected AI service vendors
-    const tokens = await db.query.serviceAccountTokens.findMany({
+    const tokens = await db._query.serviceAccountTokens.findMany({
         where: (tokens, { eq }) => eq(tokens.accountId, userId),
         columns: {
             vendor: true,
@@ -371,7 +371,7 @@ accountRoutes.openapi(getPreferencesRoute, async (c) => {
     const userId = (c as unknown as Context<{ Bindings: Env; Variables: AuthVariables }>).get('userId');
     const db = getDb(c.env.DB);
 
-    const account = await db.query.accounts.findFirst({
+    const account = await db._query.accounts.findFirst({
         where: (accounts, { eq }) => eq(accounts.id, userId),
         columns: {
             settings: true,
@@ -443,7 +443,7 @@ accountRoutes.openapi(updatePreferencesRoute, async (c) => {
     const db = getDb(c.env.DB);
 
     // Get current settings for version check
-    const currentAccount = await db.query.accounts.findFirst({
+    const currentAccount = await db._query.accounts.findFirst({
         where: (accounts, { eq }) => eq(accounts.id, userId),
         columns: {
             settings: true,
@@ -478,7 +478,7 @@ accountRoutes.openapi(updatePreferencesRoute, async (c) => {
 
     if (result.length === 0) {
         // Re-fetch to get current version for error response
-        const account = await db.query.accounts.findFirst({
+        const account = await db._query.accounts.findFirst({
             where: (accounts, { eq }) => eq(accounts.id, userId),
             columns: {
                 settings: true,
@@ -543,7 +543,7 @@ accountRoutes.openapi(getSettingsRoute, async (c) => {
     const userId = (c as unknown as Context<{ Bindings: Env; Variables: AuthVariables }>).get('userId');
     const db = getDb(c.env.DB);
 
-    const account = await db.query.accounts.findFirst({
+    const account = await db._query.accounts.findFirst({
         where: (accounts, { eq }) => eq(accounts.id, userId),
         columns: {
             settings: true,
@@ -615,7 +615,7 @@ accountRoutes.openapi(postSettingsRoute, async (c) => {
     const db = getDb(c.env.DB);
 
     // Get current settings for version check
-    const currentAccount = await db.query.accounts.findFirst({
+    const currentAccount = await db._query.accounts.findFirst({
         where: (accounts, { eq }) => eq(accounts.id, userId),
         columns: {
             settings: true,
@@ -650,7 +650,7 @@ accountRoutes.openapi(postSettingsRoute, async (c) => {
 
     if (result.length === 0) {
         // Re-fetch to get current version for error response
-        const account = await db.query.accounts.findFirst({
+        const account = await db._query.accounts.findFirst({
             where: (accounts, { eq }) => eq(accounts.id, userId),
             columns: {
                 settings: true,

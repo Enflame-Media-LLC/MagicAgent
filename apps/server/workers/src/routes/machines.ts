@@ -88,7 +88,7 @@ machineRoutes.openapi(registerMachineRoute, async (c) => {
     const db = getDb(c.env.DB);
 
     // Check if machine already exists for this user
-    const existingMachine = await db.query.machines.findFirst({
+    const existingMachine = await db._query.machines.findFirst({
         where: (machines, { eq, and }) =>
             and(eq(machines.accountId, userId), eq(machines.id, id)),
     });
@@ -278,7 +278,7 @@ machineRoutes.openapi(getMachineRoute, async (c) => {
     const { id } = c.req.valid('param');
     const db = getDb(c.env.DB);
 
-    const machine = await db.query.machines.findFirst({
+    const machine = await db._query.machines.findFirst({
         where: (machines, { eq, and }) =>
             and(eq(machines.id, id), eq(machines.accountId, userId)),
     });
@@ -363,7 +363,7 @@ machineRoutes.openapi(updateMachineStatusRoute, async (c) => {
     const db = getDb(c.env.DB);
 
     // Verify machine exists and belongs to user
-    const machine = await db.query.machines.findFirst({
+    const machine = await db._query.machines.findFirst({
         where: (machines, { eq, and }) =>
             and(eq(machines.id, id), eq(machines.accountId, userId)),
     });

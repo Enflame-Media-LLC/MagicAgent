@@ -105,7 +105,7 @@ sessionRoutes.openapi(listSessionsRoute, async (c) => {
     const userId = (c as unknown as Context<{ Bindings: Env; Variables: AuthVariables }>).get('userId');
     const db = getDb(c.env.DB);
 
-    const sessions = await db.query.sessions.findMany({
+    const sessions = await db._query.sessions.findMany({
         where: (sessions, { eq }) => eq(sessions.accountId, userId),
         orderBy: (sessions, { desc }) => [desc(sessions.updatedAt)],
         limit: 150,
@@ -285,7 +285,7 @@ sessionRoutes.openapi(activeSessionsRoute, async (c) => {
     // Calculate 15 minutes ago
     const fifteenMinutesAgo = new Date(Date.now() - 1000 * 60 * 15);
 
-    const sessions = await db.query.sessions.findMany({
+    const sessions = await db._query.sessions.findMany({
         where: (sessions, { eq, gt, and }) =>
             and(
                 eq(sessions.accountId, userId),
@@ -362,7 +362,7 @@ sessionRoutes.openapi(createSessionRoute, async (c) => {
     const db = getDb(c.env.DB);
 
     // Check if session with this tag already exists
-    const existingSession = await db.query.sessions.findFirst({
+    const existingSession = await db._query.sessions.findFirst({
         where: (sessions, { eq, and }) =>
             and(eq(sessions.accountId, userId), eq(sessions.tag, tag)),
     });
@@ -481,7 +481,7 @@ sessionRoutes.openapi(getSessionRoute, async (c) => {
     const { id } = c.req.valid('param');
     const db = getDb(c.env.DB);
 
-    const session = await db.query.sessions.findFirst({
+    const session = await db._query.sessions.findFirst({
         where: (sessions, { eq, and }) =>
             and(eq(sessions.id, id), eq(sessions.accountId, userId)),
     });
@@ -558,7 +558,7 @@ sessionRoutes.openapi(deleteSessionRoute, async (c) => {
     const db = getDb(c.env.DB);
 
     // Verify session exists and belongs to user
-    const session = await db.query.sessions.findFirst({
+    const session = await db._query.sessions.findFirst({
         where: (sessions, { eq, and }) =>
             and(eq(sessions.id, id), eq(sessions.accountId, userId)),
     });
@@ -658,7 +658,7 @@ sessionRoutes.openapi(getSessionStateRoute, async (c) => {
     const { id } = c.req.valid('param');
     const db = getDb(c.env.DB);
 
-    const session = await db.query.sessions.findFirst({
+    const session = await db._query.sessions.findFirst({
         where: (sessions, { eq, and }) =>
             and(eq(sessions.id, id), eq(sessions.accountId, userId)),
     });
@@ -751,7 +751,7 @@ sessionRoutes.openapi(archiveSessionRoute, async (c) => {
     const db = getDb(c.env.DB);
 
     // Verify session exists and belongs to user
-    const session = await db.query.sessions.findFirst({
+    const session = await db._query.sessions.findFirst({
         where: (sessions, { eq, and }) =>
             and(eq(sessions.id, id), eq(sessions.accountId, userId)),
     });
@@ -898,7 +898,7 @@ sessionRoutes.openapi(createSessionMessageRoute, async (c) => {
     const db = getDb(c.env.DB);
 
     // Verify session exists and belongs to user
-    const session = await db.query.sessions.findFirst({
+    const session = await db._query.sessions.findFirst({
         where: (sessions, { eq, and }) =>
             and(eq(sessions.id, sessionId), eq(sessions.accountId, userId)),
     });
@@ -992,7 +992,7 @@ sessionRoutes.openapi(listSessionMessagesRoute, async (c) => {
     const db = getDb(c.env.DB);
 
     // Verify session exists and belongs to user
-    const session = await db.query.sessions.findFirst({
+    const session = await db._query.sessions.findFirst({
         where: (sessions, { eq, and }) =>
             and(eq(sessions.id, sessionId), eq(sessions.accountId, userId)),
     });
@@ -1002,7 +1002,7 @@ sessionRoutes.openapi(listSessionMessagesRoute, async (c) => {
     }
 
     // Fetch messages ordered by createdAt descending (most recent first)
-    const messages = await db.query.sessionMessages.findMany({
+    const messages = await db._query.sessionMessages.findMany({
         where: (sessionMessages, { eq }) => eq(sessionMessages.sessionId, sessionId),
         orderBy: (sessionMessages, { desc }) => [desc(sessionMessages.createdAt)],
         limit: 150,
@@ -1079,7 +1079,7 @@ sessionRoutes.openapi(paginatedMessagesRoute, async (c) => {
     const db = getDb(c.env.DB);
 
     // Verify session exists and belongs to user
-    const session = await db.query.sessions.findFirst({
+    const session = await db._query.sessions.findFirst({
         where: (sessions, { eq, and }) =>
             and(eq(sessions.id, sessionId), eq(sessions.accountId, userId)),
     });

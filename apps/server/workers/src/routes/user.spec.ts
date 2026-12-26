@@ -117,7 +117,7 @@ function createMockDb(options: {
     const insertedFeedItems: MockFeedItem[] = [];
 
     return {
-        query: {
+        _query: {
             accounts: {
                 findFirst: vi.fn(async () => accounts[0] || null),
                 findMany: vi.fn(async () => accounts),
@@ -240,8 +240,8 @@ describe('user routes (HAP-909)', () => {
             ];
 
             const mockDb = createMockDb({ accounts: mockUsers });
-            mockDb.query.accounts.findMany = vi.fn().mockResolvedValue(mockUsers);
-            mockDb.query.userRelationships.findFirst = vi.fn().mockResolvedValue(null);
+            mockDb._query.accounts.findMany = vi.fn().mockResolvedValue(mockUsers);
+            mockDb._query.userRelationships.findFirst = vi.fn().mockResolvedValue(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -258,7 +258,7 @@ describe('user routes (HAP-909)', () => {
 
         it('should return empty array when no users match', async () => {
             const mockDb = createMockDb({ accounts: [] });
-            mockDb.query.accounts.findMany = vi.fn().mockResolvedValue([]);
+            mockDb._query.accounts.findMany = vi.fn().mockResolvedValue([]);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -280,8 +280,8 @@ describe('user routes (HAP-909)', () => {
             ];
 
             const mockDb = createMockDb({ accounts: mockUsers });
-            mockDb.query.accounts.findMany = vi.fn().mockResolvedValue(mockUsers.slice(0, 2));
-            mockDb.query.userRelationships.findFirst = vi.fn().mockResolvedValue(null);
+            mockDb._query.accounts.findMany = vi.fn().mockResolvedValue(mockUsers.slice(0, 2));
+            mockDb._query.userRelationships.findFirst = vi.fn().mockResolvedValue(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -316,8 +316,8 @@ describe('user routes (HAP-909)', () => {
             });
 
             const mockDb = createMockDb({ accounts: [mockUser] });
-            mockDb.query.accounts.findMany = vi.fn().mockResolvedValue([mockUser]);
-            mockDb.query.userRelationships.findFirst = vi.fn().mockResolvedValue(null);
+            mockDb._query.accounts.findMany = vi.fn().mockResolvedValue([mockUser]);
+            mockDb._query.userRelationships.findFirst = vi.fn().mockResolvedValue(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -340,8 +340,8 @@ describe('user routes (HAP-909)', () => {
             const mockUser = createMockAccount({ id: 'user-1', username: 'john' });
 
             const mockDb = createMockDb({ accounts: [mockUser] });
-            mockDb.query.accounts.findMany = vi.fn().mockResolvedValue([mockUser]);
-            mockDb.query.userRelationships.findFirst = vi.fn().mockResolvedValue(null);
+            mockDb._query.accounts.findMany = vi.fn().mockResolvedValue([mockUser]);
+            mockDb._query.userRelationships.findFirst = vi.fn().mockResolvedValue(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -366,8 +366,8 @@ describe('user routes (HAP-909)', () => {
             };
 
             const mockDb = createMockDb({ accounts: [mockUser], relationships: [mockRelationship] });
-            mockDb.query.accounts.findMany = vi.fn().mockResolvedValue([mockUser]);
-            mockDb.query.userRelationships.findFirst = vi.fn().mockResolvedValue(mockRelationship);
+            mockDb._query.accounts.findMany = vi.fn().mockResolvedValue([mockUser]);
+            mockDb._query.userRelationships.findFirst = vi.fn().mockResolvedValue(mockRelationship);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -398,8 +398,8 @@ describe('user routes (HAP-909)', () => {
             });
 
             const mockDb = createMockDb({ accounts: [mockUser] });
-            mockDb.query.accounts.findFirst = vi.fn().mockResolvedValue(mockUser);
-            mockDb.query.userRelationships.findFirst = vi.fn().mockResolvedValue(null);
+            mockDb._query.accounts.findFirst = vi.fn().mockResolvedValue(mockUser);
+            mockDb._query.userRelationships.findFirst = vi.fn().mockResolvedValue(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -420,7 +420,7 @@ describe('user routes (HAP-909)', () => {
 
         it('should return 404 when user not found', async () => {
             const mockDb = createMockDb();
-            mockDb.query.accounts.findFirst = vi.fn().mockResolvedValue(null);
+            mockDb._query.accounts.findFirst = vi.fn().mockResolvedValue(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -456,8 +456,8 @@ describe('user routes (HAP-909)', () => {
             };
 
             const mockDb = createMockDb({ accounts: [mockUser], relationships: [mockRelationship] });
-            mockDb.query.accounts.findFirst = vi.fn().mockResolvedValue(mockUser);
-            mockDb.query.userRelationships.findFirst = vi.fn().mockResolvedValue(mockRelationship);
+            mockDb._query.accounts.findFirst = vi.fn().mockResolvedValue(mockUser);
+            mockDb._query.userRelationships.findFirst = vi.fn().mockResolvedValue(mockRelationship);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -502,7 +502,7 @@ describe('user routes (HAP-909)', () => {
         it('should return null user when target user not found', async () => {
             const currentUser = createMockAccount({ id: 'test-user-id' });
             const mockDb = createMockDb({ accounts: [currentUser] });
-            mockDb.query.accounts.findFirst = vi.fn()
+            mockDb._query.accounts.findFirst = vi.fn()
                 .mockResolvedValueOnce(currentUser)  // First call: find current user
                 .mockResolvedValueOnce(null);        // Second call: find target user
             vi.mocked(getDb).mockReturnValue(mockDb as never);
@@ -522,7 +522,7 @@ describe('user routes (HAP-909)', () => {
 
         it('should return null user when current user not found', async () => {
             const mockDb = createMockDb();
-            mockDb.query.accounts.findFirst = vi.fn().mockResolvedValue(null);
+            mockDb._query.accounts.findFirst = vi.fn().mockResolvedValue(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -554,17 +554,17 @@ describe('user routes (HAP-909)', () => {
             };
 
             const mockDb = createMockDb({ accounts: [currentUser, targetUser], relationships: [targetRelationship] });
-            mockDb.query.accounts.findFirst = vi.fn()
+            mockDb._query.accounts.findFirst = vi.fn()
                 .mockResolvedValueOnce(currentUser)
                 .mockResolvedValueOnce(targetUser)
                 .mockResolvedValueOnce(currentUser)  // For feed notification
                 .mockResolvedValueOnce(targetUser);  // For feed notification
-            mockDb.query.userRelationships.findFirst = vi.fn()
+            mockDb._query.userRelationships.findFirst = vi.fn()
                 .mockResolvedValueOnce(null)              // Current user's relationship (none)
                 .mockResolvedValueOnce(targetRelationship) // Target's relationship (requested)
                 .mockResolvedValueOnce(targetRelationship) // For relationshipSet
                 .mockResolvedValueOnce(null);             // For relationshipSet
-            mockDb.query.userFeedItems.findFirst = vi.fn().mockResolvedValue(null);
+            mockDb._query.userFeedItems.findFirst = vi.fn().mockResolvedValue(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -590,16 +590,16 @@ describe('user routes (HAP-909)', () => {
             });
 
             const mockDb = createMockDb({ accounts: [currentUser, targetUser] });
-            mockDb.query.accounts.findFirst = vi.fn()
+            mockDb._query.accounts.findFirst = vi.fn()
                 .mockResolvedValueOnce(currentUser)
                 .mockResolvedValueOnce(targetUser);
-            mockDb.query.userRelationships.findFirst = vi.fn()
+            mockDb._query.userRelationships.findFirst = vi.fn()
                 .mockResolvedValueOnce(null)  // Current user's relationship (none)
                 .mockResolvedValueOnce(null)  // Target's relationship (none)
                 .mockResolvedValueOnce(null)  // For relationshipSet
                 .mockResolvedValueOnce(null)  // For relationshipSet
                 .mockResolvedValueOnce({ status: 'pending', lastNotifiedAt: null }); // For notification check
-            mockDb.query.userFeedItems.findFirst = vi.fn().mockResolvedValue(null);
+            mockDb._query.userFeedItems.findFirst = vi.fn().mockResolvedValue(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -625,10 +625,10 @@ describe('user routes (HAP-909)', () => {
             });
 
             const mockDb = createMockDb({ accounts: [currentUser, targetUser] });
-            mockDb.query.accounts.findFirst = vi.fn()
+            mockDb._query.accounts.findFirst = vi.fn()
                 .mockResolvedValueOnce(currentUser)
                 .mockResolvedValueOnce(targetUser);
-            mockDb.query.userRelationships.findFirst = vi.fn()
+            mockDb._query.userRelationships.findFirst = vi.fn()
                 .mockResolvedValueOnce(null)  // Current user's relationship (none)
                 .mockResolvedValueOnce(null); // Target's relationship (none)
             vi.mocked(getDb).mockReturnValue(mockDb as never);
@@ -655,14 +655,14 @@ describe('user routes (HAP-909)', () => {
             });
 
             const mockDb = createMockDb({ accounts: [currentUser, targetUser] });
-            mockDb.query.accounts.findFirst = vi.fn()
+            mockDb._query.accounts.findFirst = vi.fn()
                 .mockResolvedValueOnce(currentUser)
                 .mockResolvedValueOnce(targetUser);
-            mockDb.query.userRelationships.findFirst = vi.fn()
+            mockDb._query.userRelationships.findFirst = vi.fn()
                 .mockResolvedValueOnce(null)  // Current user's relationship (none)
                 .mockResolvedValueOnce(null); // Target's relationship (none)
             // Mock no mutual friends
-            mockDb.query.userRelationships.findMany = vi.fn().mockResolvedValue([]);
+            mockDb._query.userRelationships.findMany = vi.fn().mockResolvedValue([]);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -693,18 +693,18 @@ describe('user routes (HAP-909)', () => {
             };
 
             const mockDb = createMockDb({ accounts: [currentUser, targetUser], relationships: [mutualFriend] });
-            mockDb.query.accounts.findFirst = vi.fn()
+            mockDb._query.accounts.findFirst = vi.fn()
                 .mockResolvedValueOnce(currentUser)
                 .mockResolvedValueOnce(targetUser);
-            mockDb.query.userRelationships.findFirst = vi.fn()
+            mockDb._query.userRelationships.findFirst = vi.fn()
                 .mockResolvedValueOnce(null)  // Current user's relationship (none)
                 .mockResolvedValueOnce(null)  // Target's relationship (none)
                 .mockResolvedValueOnce({ status: 'friend' })  // Mutual friend check
                 .mockResolvedValueOnce(null)  // For relationshipSet
                 .mockResolvedValueOnce(null)  // For relationshipSet
                 .mockResolvedValueOnce({ status: 'pending', lastNotifiedAt: null }); // For notification check
-            mockDb.query.userRelationships.findMany = vi.fn().mockResolvedValue([mutualFriend]);
-            mockDb.query.userFeedItems.findFirst = vi.fn().mockResolvedValue(null);
+            mockDb._query.userRelationships.findMany = vi.fn().mockResolvedValue([mutualFriend]);
+            mockDb._query.userFeedItems.findFirst = vi.fn().mockResolvedValue(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -735,10 +735,10 @@ describe('user routes (HAP-909)', () => {
             };
 
             const mockDb = createMockDb({ accounts: [currentUser, targetUser], relationships: [existingRelationship] });
-            mockDb.query.accounts.findFirst = vi.fn()
+            mockDb._query.accounts.findFirst = vi.fn()
                 .mockResolvedValueOnce(currentUser)
                 .mockResolvedValueOnce(targetUser);
-            mockDb.query.userRelationships.findFirst = vi.fn()
+            mockDb._query.userRelationships.findFirst = vi.fn()
                 .mockResolvedValueOnce(existingRelationship)  // Current user's relationship (friend)
                 .mockResolvedValueOnce(null);                  // Target's relationship
             vi.mocked(getDb).mockReturnValue(mockDb as never);
@@ -771,16 +771,16 @@ describe('user routes (HAP-909)', () => {
             };
 
             const mockDb = createMockDb({ accounts: [currentUser, targetUser], relationships: [rejectedRelationship] });
-            mockDb.query.accounts.findFirst = vi.fn()
+            mockDb._query.accounts.findFirst = vi.fn()
                 .mockResolvedValueOnce(currentUser)
                 .mockResolvedValueOnce(targetUser);
-            mockDb.query.userRelationships.findFirst = vi.fn()
+            mockDb._query.userRelationships.findFirst = vi.fn()
                 .mockResolvedValueOnce(rejectedRelationship)  // Current user's relationship (rejected)
                 .mockResolvedValueOnce(null)  // Target's relationship (none)
                 .mockResolvedValueOnce(rejectedRelationship)  // For relationshipSet
                 .mockResolvedValueOnce(null)  // For relationshipSet
                 .mockResolvedValueOnce({ status: 'pending', lastNotifiedAt: null }); // For notification check
-            mockDb.query.userFeedItems.findFirst = vi.fn().mockResolvedValue(null);
+            mockDb._query.userFeedItems.findFirst = vi.fn().mockResolvedValue(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -819,16 +819,16 @@ describe('user routes (HAP-909)', () => {
             });
 
             const mockDb = createMockDb({ accounts: [currentUser, targetUser] });
-            mockDb.query.accounts.findFirst = vi.fn()
+            mockDb._query.accounts.findFirst = vi.fn()
                 .mockResolvedValueOnce(currentUser)
                 .mockResolvedValueOnce(targetUser);
-            mockDb.query.userRelationships.findFirst = vi.fn()
+            mockDb._query.userRelationships.findFirst = vi.fn()
                 .mockResolvedValueOnce(null)  // Current user's relationship (none)
                 .mockResolvedValueOnce(null)  // Target's relationship (none)
                 .mockResolvedValueOnce(null)  // For relationshipSet
                 .mockResolvedValueOnce(null)  // For relationshipSet
                 .mockResolvedValueOnce({ status: 'pending', lastNotifiedAt: null }); // For notification check
-            mockDb.query.userFeedItems.findFirst = vi.fn().mockResolvedValue(null);
+            mockDb._query.userFeedItems.findFirst = vi.fn().mockResolvedValue(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const mockEventRouter = {
@@ -861,7 +861,7 @@ describe('user routes (HAP-909)', () => {
         it('should return null user when target user not found', async () => {
             const currentUser = createMockAccount({ id: 'test-user-id' });
             const mockDb = createMockDb({ accounts: [currentUser] });
-            mockDb.query.accounts.findFirst = vi.fn()
+            mockDb._query.accounts.findFirst = vi.fn()
                 .mockResolvedValueOnce(currentUser)
                 .mockResolvedValueOnce(null);  // Target not found
             vi.mocked(getDb).mockReturnValue(mockDb as never);
@@ -881,7 +881,7 @@ describe('user routes (HAP-909)', () => {
 
         it('should return null user when current user not found', async () => {
             const mockDb = createMockDb();
-            mockDb.query.accounts.findFirst = vi.fn().mockResolvedValue(null);
+            mockDb._query.accounts.findFirst = vi.fn().mockResolvedValue(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -911,10 +911,10 @@ describe('user routes (HAP-909)', () => {
             };
 
             const mockDb = createMockDb({ accounts: [currentUser, targetUser], relationships: [outgoingRequest] });
-            mockDb.query.accounts.findFirst = vi.fn()
+            mockDb._query.accounts.findFirst = vi.fn()
                 .mockResolvedValueOnce(currentUser)
                 .mockResolvedValueOnce(targetUser);
-            mockDb.query.userRelationships.findFirst = vi.fn()
+            mockDb._query.userRelationships.findFirst = vi.fn()
                 .mockResolvedValueOnce(outgoingRequest)  // Current user's relationship (requested)
                 .mockResolvedValueOnce(null)              // Target's relationship
                 .mockResolvedValueOnce(outgoingRequest); // For relationshipSet
@@ -947,10 +947,10 @@ describe('user routes (HAP-909)', () => {
             };
 
             const mockDb = createMockDb({ accounts: [currentUser, targetUser], relationships: [friendship] });
-            mockDb.query.accounts.findFirst = vi.fn()
+            mockDb._query.accounts.findFirst = vi.fn()
                 .mockResolvedValueOnce(currentUser)
                 .mockResolvedValueOnce(targetUser);
-            mockDb.query.userRelationships.findFirst = vi.fn()
+            mockDb._query.userRelationships.findFirst = vi.fn()
                 .mockResolvedValueOnce(friendship)  // Current user's relationship (friend)
                 .mockResolvedValueOnce({ status: 'friend' })  // Target's relationship (friend)
                 .mockResolvedValueOnce(friendship)  // For relationshipSet (target -> user)
@@ -984,10 +984,10 @@ describe('user routes (HAP-909)', () => {
             };
 
             const mockDb = createMockDb({ accounts: [currentUser, targetUser], relationships: [incomingRequest] });
-            mockDb.query.accounts.findFirst = vi.fn()
+            mockDb._query.accounts.findFirst = vi.fn()
                 .mockResolvedValueOnce(currentUser)
                 .mockResolvedValueOnce(targetUser);
-            mockDb.query.userRelationships.findFirst = vi.fn()
+            mockDb._query.userRelationships.findFirst = vi.fn()
                 .mockResolvedValueOnce(incomingRequest)  // Current user's relationship (pending)
                 .mockResolvedValueOnce({ status: 'requested' })  // Target's relationship (requested)
                 .mockResolvedValueOnce(incomingRequest)  // For relationshipSet
@@ -1021,10 +1021,10 @@ describe('user routes (HAP-909)', () => {
             };
 
             const mockDb = createMockDb({ accounts: [currentUser, targetUser], relationships: [incomingRequest] });
-            mockDb.query.accounts.findFirst = vi.fn()
+            mockDb._query.accounts.findFirst = vi.fn()
                 .mockResolvedValueOnce(currentUser)
                 .mockResolvedValueOnce(targetUser);
-            mockDb.query.userRelationships.findFirst = vi.fn()
+            mockDb._query.userRelationships.findFirst = vi.fn()
                 .mockResolvedValueOnce(incomingRequest)  // Current user's relationship (pending)
                 .mockResolvedValueOnce({ status: 'rejected' })  // Target's relationship (rejected)
                 .mockResolvedValueOnce(incomingRequest); // For relationshipSet
@@ -1057,10 +1057,10 @@ describe('user routes (HAP-909)', () => {
             };
 
             const mockDb = createMockDb({ accounts: [currentUser, targetUser], relationships: [noRelationship] });
-            mockDb.query.accounts.findFirst = vi.fn()
+            mockDb._query.accounts.findFirst = vi.fn()
                 .mockResolvedValueOnce(currentUser)
                 .mockResolvedValueOnce(targetUser);
-            mockDb.query.userRelationships.findFirst = vi.fn()
+            mockDb._query.userRelationships.findFirst = vi.fn()
                 .mockResolvedValueOnce(noRelationship)  // Current user's relationship (none)
                 .mockResolvedValueOnce(null);            // Target's relationship
             vi.mocked(getDb).mockReturnValue(mockDb as never);
@@ -1114,7 +1114,7 @@ describe('user routes (HAP-909)', () => {
             };
 
             const mockDb = createMockDb({ relationships: [friendRelationship] });
-            mockDb.query.userRelationships.findMany = vi.fn().mockResolvedValue([friendRelationship]);
+            mockDb._query.userRelationships.findMany = vi.fn().mockResolvedValue([friendRelationship]);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -1133,7 +1133,7 @@ describe('user routes (HAP-909)', () => {
 
         it('should return empty array when no friends', async () => {
             const mockDb = createMockDb({ relationships: [] });
-            mockDb.query.userRelationships.findMany = vi.fn().mockResolvedValue([]);
+            mockDb._query.userRelationships.findMany = vi.fn().mockResolvedValue([]);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -1173,7 +1173,7 @@ describe('user routes (HAP-909)', () => {
             ];
 
             const mockDb = createMockDb({ relationships });
-            mockDb.query.userRelationships.findMany = vi.fn().mockResolvedValue(relationships);
+            mockDb._query.userRelationships.findMany = vi.fn().mockResolvedValue(relationships);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -1219,7 +1219,7 @@ describe('user routes (HAP-909)', () => {
             });
 
             const mockDb = createMockDb({ accounts: [mockUser] });
-            mockDb.query.accounts.findFirst = vi.fn().mockResolvedValue(mockUser);
+            mockDb._query.accounts.findFirst = vi.fn().mockResolvedValue(mockUser);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -1246,7 +1246,7 @@ describe('user routes (HAP-909)', () => {
             });
 
             const mockDb = createMockDb({ accounts: [mockUser] });
-            mockDb.query.accounts.findFirst = vi.fn().mockResolvedValue(mockUser);
+            mockDb._query.accounts.findFirst = vi.fn().mockResolvedValue(mockUser);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -1267,7 +1267,7 @@ describe('user routes (HAP-909)', () => {
             });
 
             const mockDb = createMockDb({ accounts: [mockUser] });
-            mockDb.query.accounts.findFirst = vi.fn().mockResolvedValue(mockUser);
+            mockDb._query.accounts.findFirst = vi.fn().mockResolvedValue(mockUser);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -1288,7 +1288,7 @@ describe('user routes (HAP-909)', () => {
             });
 
             const mockDb = createMockDb({ accounts: [mockUser] });
-            mockDb.query.accounts.findFirst = vi.fn().mockResolvedValue(mockUser);
+            mockDb._query.accounts.findFirst = vi.fn().mockResolvedValue(mockUser);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -1304,7 +1304,7 @@ describe('user routes (HAP-909)', () => {
 
         it('should return 401 when user not found', async () => {
             const mockDb = createMockDb();
-            mockDb.query.accounts.findFirst = vi.fn().mockResolvedValue(null);
+            mockDb._query.accounts.findFirst = vi.fn().mockResolvedValue(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -1349,7 +1349,7 @@ describe('user routes (HAP-909)', () => {
             });
 
             const mockDb = createMockDb({ accounts: [mockUser] });
-            mockDb.query.accounts.findFirst = vi.fn().mockResolvedValue(mockUser);
+            mockDb._query.accounts.findFirst = vi.fn().mockResolvedValue(mockUser);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -1374,7 +1374,7 @@ describe('user routes (HAP-909)', () => {
             });
 
             const mockDb = createMockDb({ accounts: [mockUser] });
-            mockDb.query.accounts.findFirst = vi.fn().mockResolvedValue(mockUser);
+            mockDb._query.accounts.findFirst = vi.fn().mockResolvedValue(mockUser);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -1399,7 +1399,7 @@ describe('user routes (HAP-909)', () => {
             });
 
             const mockDb = createMockDb({ accounts: [mockUser] });
-            mockDb.query.accounts.findFirst = vi.fn().mockResolvedValue(mockUser);
+            mockDb._query.accounts.findFirst = vi.fn().mockResolvedValue(mockUser);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -1424,7 +1424,7 @@ describe('user routes (HAP-909)', () => {
             });
 
             const mockDb = createMockDb({ accounts: [mockUser] });
-            mockDb.query.accounts.findFirst = vi.fn().mockResolvedValue(mockUser);
+            mockDb._query.accounts.findFirst = vi.fn().mockResolvedValue(mockUser);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -1449,7 +1449,7 @@ describe('user routes (HAP-909)', () => {
             });
 
             const mockDb = createMockDb({ accounts: [mockUser] });
-            mockDb.query.accounts.findFirst = vi.fn().mockResolvedValue(mockUser);
+            mockDb._query.accounts.findFirst = vi.fn().mockResolvedValue(mockUser);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -1477,7 +1477,7 @@ describe('user routes (HAP-909)', () => {
 
         it('should return 401 when user not found', async () => {
             const mockDb = createMockDb();
-            mockDb.query.accounts.findFirst = vi.fn().mockResolvedValue(null);
+            mockDb._query.accounts.findFirst = vi.fn().mockResolvedValue(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -1516,7 +1516,7 @@ describe('user routes (HAP-909)', () => {
             });
 
             const mockDb = createMockDb({ accounts: [mockUser] });
-            mockDb.query.accounts.findFirst = vi.fn().mockResolvedValue(mockUser);
+            mockDb._query.accounts.findFirst = vi.fn().mockResolvedValue(mockUser);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -1564,16 +1564,16 @@ describe('user routes (HAP-909)', () => {
             };
 
             const mockDb = createMockDb({ accounts: [currentUser, targetUser], relationships: [rejectedRelationship] });
-            mockDb.query.accounts.findFirst = vi.fn()
+            mockDb._query.accounts.findFirst = vi.fn()
                 .mockResolvedValueOnce(currentUser)
                 .mockResolvedValueOnce(targetUser);
-            mockDb.query.userRelationships.findFirst = vi.fn()
+            mockDb._query.userRelationships.findFirst = vi.fn()
                 .mockResolvedValueOnce({ status: 'rejected' })  // Current user's relationship (rejected)
                 .mockResolvedValueOnce(rejectedRelationship)    // Target's relationship
                 .mockResolvedValueOnce({ status: 'rejected' })  // For relationshipSet
                 .mockResolvedValueOnce(rejectedRelationship)    // For relationshipSet
                 .mockResolvedValueOnce({ status: 'rejected', lastNotifiedAt: null }); // For notification check - should NOT send due to rejected status
-            mockDb.query.userFeedItems.findFirst = vi.fn().mockResolvedValue(null);
+            mockDb._query.userFeedItems.findFirst = vi.fn().mockResolvedValue(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -1603,16 +1603,16 @@ describe('user routes (HAP-909)', () => {
             };
 
             const mockDb = createMockDb({ accounts: [currentUser, targetUser], relationships: [recentNotification] });
-            mockDb.query.accounts.findFirst = vi.fn()
+            mockDb._query.accounts.findFirst = vi.fn()
                 .mockResolvedValueOnce(currentUser)
                 .mockResolvedValueOnce(targetUser);
-            mockDb.query.userRelationships.findFirst = vi.fn()
+            mockDb._query.userRelationships.findFirst = vi.fn()
                 .mockResolvedValueOnce(null)               // Current user's relationship (none)
                 .mockResolvedValueOnce(null)               // Target's relationship (none)
                 .mockResolvedValueOnce(null)               // For relationshipSet
                 .mockResolvedValueOnce(null)               // For relationshipSet
                 .mockResolvedValueOnce(recentNotification); // For notification check - within 24h
-            mockDb.query.userFeedItems.findFirst = vi.fn().mockResolvedValue(null);
+            mockDb._query.userFeedItems.findFirst = vi.fn().mockResolvedValue(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -1643,17 +1643,17 @@ describe('user routes (HAP-909)', () => {
             };
 
             const mockDb = createMockDb({ accounts: [currentUser, targetUser], relationships: [oldNotification] });
-            mockDb.query.accounts.findFirst = vi.fn()
+            mockDb._query.accounts.findFirst = vi.fn()
                 .mockResolvedValueOnce(currentUser)
                 .mockResolvedValueOnce(targetUser)
                 .mockResolvedValueOnce(targetUser);  // For feed notification
-            mockDb.query.userRelationships.findFirst = vi.fn()
+            mockDb._query.userRelationships.findFirst = vi.fn()
                 .mockResolvedValueOnce(null)            // Current user's relationship (none)
                 .mockResolvedValueOnce(null)            // Target's relationship (none)
                 .mockResolvedValueOnce(null)            // For relationshipSet
                 .mockResolvedValueOnce(null)            // For relationshipSet
                 .mockResolvedValueOnce(oldNotification); // For notification check - past 24h
-            mockDb.query.userFeedItems.findFirst = vi.fn().mockResolvedValue(null);
+            mockDb._query.userFeedItems.findFirst = vi.fn().mockResolvedValue(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -1687,17 +1687,17 @@ describe('user routes (HAP-909)', () => {
             };
 
             const mockDb = createMockDb({ accounts: [currentUser, targetUser], feedItems: [existingFeedItem] });
-            mockDb.query.accounts.findFirst = vi.fn()
+            mockDb._query.accounts.findFirst = vi.fn()
                 .mockResolvedValueOnce(currentUser)
                 .mockResolvedValueOnce(targetUser)
                 .mockResolvedValueOnce(targetUser);  // For feed notification
-            mockDb.query.userRelationships.findFirst = vi.fn()
+            mockDb._query.userRelationships.findFirst = vi.fn()
                 .mockResolvedValueOnce(null)  // Current user's relationship (none)
                 .mockResolvedValueOnce(null)  // Target's relationship (none)
                 .mockResolvedValueOnce(null)  // For relationshipSet
                 .mockResolvedValueOnce(null)  // For relationshipSet
                 .mockResolvedValueOnce({ status: 'pending', lastNotifiedAt: null }); // For notification check
-            mockDb.query.userFeedItems.findFirst = vi.fn().mockResolvedValue(existingFeedItem);
+            mockDb._query.userFeedItems.findFirst = vi.fn().mockResolvedValue(existingFeedItem);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();

@@ -94,9 +94,6 @@ const BundleSizeLatestSchema = z
  */
 type MetricsSummary = z.infer<typeof MetricsSummarySchema>;
 type TimeseriesPoint = z.infer<typeof TimeseriesPointSchema>;
-type CacheHitRate = z.infer<typeof CacheHitRateSchema>;
-type ModeDistribution = z.infer<typeof ModeDistributionSchema>;
-type BundleSizePoint = z.infer<typeof BundleSizePointSchema>;
 type BundleSizeLatest = z.infer<typeof BundleSizeLatestSchema>;
 
 /*
@@ -1000,9 +997,6 @@ const ValidationTimeseriesPointSchema = z
     })
     .openapi('ValidationTimeseriesPoint');
 
-type ValidationSummary = z.infer<typeof ValidationSummarySchema>;
-type UnknownTypeBreakdown = z.infer<typeof UnknownTypeBreakdownSchema>;
-type ValidationTimeseriesPoint = z.infer<typeof ValidationTimeseriesPointSchema>;
 
 // Validation Summary Route
 // HAP-638: Added hours parameter for time range filtering
@@ -1470,8 +1464,6 @@ const ErrorBreakdownSchema = z
     .openapi('ErrorBreakdown');
 
 type WebSocketSummary = z.infer<typeof WebSocketSummarySchema>;
-type ConnectionTimePoint = z.infer<typeof ConnectionTimePointSchema>;
-type BroadcastLatencyPoint = z.infer<typeof BroadcastLatencyPointSchema>;
 type ErrorBreakdown = z.infer<typeof ErrorBreakdownSchema>;
 
 // WebSocket Summary Route

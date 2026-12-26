@@ -1,0 +1,3175 @@
+{
+  "version": 1,
+  "meta": {
+    "lastScanned": "2026-07-15T02:12:44.458Z",
+    "fileCount": 527,
+    "hits": 0,
+    "misses": 0,
+    "renderedHash": "95b0337f1d52e1774186319bdbdeac81091911f675a89743f7795bd99d06dce0",
+    "storeUpdatedAt": "2026-07-15T02:12:44.463Z"
+  },
+  "files": {
+    ".gitignore": {
+      "description": "Git ignore rules",
+      "tokens": 256,
+      "updatedAt": "2026-07-15T02:12:44.459Z",
+      "source": "md-import"
+    },
+    ".mcp.json": {
+      "description": "",
+      "tokens": 236,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".optibot": {
+      "description": "",
+      "tokens": 82,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".oxfmtrc.json": {
+      "description": "",
+      "tokens": 135,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".pre-commit-config.yaml": {
+      "description": "",
+      "tokens": 29,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".yarnrc.yml": {
+      "description": "",
+      "tokens": 220,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    "AGENTS.md": {
+      "description": "GitNexus — Code Intelligence",
+      "tokens": 653,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    "CLAUDE.md": {
+      "description": "OpenWolf",
+      "tokens": 5887,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    "knip.json": {
+      "description": "/*.ts\"],",
+      "tokens": 1687,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    "knowledge.md": {
+      "description": "Project Knowledge",
+      "tokens": 727,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    "oxlint.json": {
+      "description": "",
+      "tokens": 216,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    "package.json": {
+      "description": "Node.js package manifest",
+      "tokens": 688,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    "README.md": {
+      "description": "Project documentation",
+      "tokens": 759,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    "repomix-output.md": {
+      "description": "File Summary",
+      "tokens": 131306,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    "turbo.json": {
+      "description": "Turborepo configuration",
+      "tokens": 563,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".agents/skills/better-icons/SKILL.md": {
+      "description": "Better Icons",
+      "tokens": 606,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".agents/types/agent-definition.ts": {
+      "description": "Codebuff Agent Type Definitions",
+      "tokens": 3677,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".agents/types/tools.ts": {
+      "description": "Union type of all available tool names",
+      "tokens": 3167,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".agents/types/util-types.ts": {
+      "description": "JSON Schema definition (for prompt schema or output schema)",
+      "tokens": 952,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/settings.json": {
+      "description": "",
+      "tokens": 441,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/settings.local.json": {
+      "description": "",
+      "tokens": 2459,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/rules/openwolf.md": {
+      "description": "",
+      "tokens": 313,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/skills/generated/acp/SKILL.md": {
+      "description": "Acp",
+      "tokens": 1138,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/skills/generated/api/SKILL.md": {
+      "description": "Api",
+      "tokens": 1213,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/skills/generated/auth/SKILL.md": {
+      "description": "Auth",
+      "tokens": 1103,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/skills/generated/codex/SKILL.md": {
+      "description": "Codex",
+      "tokens": 1049,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/skills/generated/commands/SKILL.md": {
+      "description": "Commands",
+      "tokens": 1139,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/skills/generated/components/SKILL.md": {
+      "description": "Components",
+      "tokens": 1301,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/skills/generated/composables/SKILL.md": {
+      "description": "Composables",
+      "tokens": 1185,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/skills/generated/daemon/SKILL.md": {
+      "description": "Daemon",
+      "tokens": 1242,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/skills/generated/durable-objects/SKILL.md": {
+      "description": "Durable-objects",
+      "tokens": 1301,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/skills/generated/encryption/SKILL.md": {
+      "description": "Encryption",
+      "tokens": 1286,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/skills/generated/events/SKILL.md": {
+      "description": "Events",
+      "tokens": 1249,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/skills/generated/gemini/SKILL.md": {
+      "description": "Gemini",
+      "tokens": 1111,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/skills/generated/hooks/SKILL.md": {
+      "description": "Hooks",
+      "tokens": 1311,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/skills/generated/scripts/SKILL.md": {
+      "description": "Scripts",
+      "tokens": 926,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/skills/generated/services/SKILL.md": {
+      "description": "Services",
+      "tokens": 1104,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/skills/generated/stores/SKILL.md": {
+      "description": "Stores",
+      "tokens": 1041,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/skills/generated/sync/SKILL.md": {
+      "description": "Sync",
+      "tokens": 1322,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/skills/generated/ui/SKILL.md": {
+      "description": "Ui",
+      "tokens": 1078,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/skills/generated/views/SKILL.md": {
+      "description": "Views",
+      "tokens": 1038,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/skills/generated/voice/SKILL.md": {
+      "description": "Voice",
+      "tokens": 1223,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/skills/gitnexus/gitnexus-cli/SKILL.md": {
+      "description": "GitNexus CLI Commands",
+      "tokens": 917,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md": {
+      "description": "Debugging with GitNexus",
+      "tokens": 780,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md": {
+      "description": "Exploring Codebases with GitNexus",
+      "tokens": 749,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/skills/gitnexus/gitnexus-guide/SKILL.md": {
+      "description": "GitNexus Guide",
+      "tokens": 867,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md": {
+      "description": "Impact Analysis with GitNexus",
+      "tokens": 723,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md": {
+      "description": "Refactoring with GitNexus",
+      "tokens": 1010,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/.gitignore": {
+      "description": "Git ignore rules",
+      "tokens": 253,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/.oxfmtrc.json": {
+      "description": "",
+      "tokens": 135,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/.yarnrc.yml": {
+      "description": "",
+      "tokens": 54,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/CLAUDE.md": {
+      "description": "CLAUDE.md",
+      "tokens": 5177,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/knip.json": {
+      "description": "/*.ts\"],",
+      "tokens": 1687,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/knowledge.md": {
+      "description": "Project Knowledge",
+      "tokens": 727,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/oxlint.json": {
+      "description": "",
+      "tokens": 216,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/package.json": {
+      "description": "Node.js package manifest",
+      "tokens": 586,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/README.md": {
+      "description": "Project documentation",
+      "tokens": 759,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/repomix-output.md": {
+      "description": "File Summary",
+      "tokens": 131306,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/turbo.json": {
+      "description": "Turborepo configuration",
+      "tokens": 558,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/.agents/skills/better-icons/SKILL.md": {
+      "description": "Better Icons",
+      "tokens": 606,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/.agents/types/agent-definition.ts": {
+      "description": "Codebuff Agent Type Definitions",
+      "tokens": 3677,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/.agents/types/tools.ts": {
+      "description": "Union type of all available tool names",
+      "tokens": 3167,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/.agents/types/util-types.ts": {
+      "description": "JSON Schema definition (for prompt schema or output schema)",
+      "tokens": 952,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/.claude/settings.local.json": {
+      "description": "",
+      "tokens": 2459,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/.codebuff/agents/74335e22daab4ca9948a6718079ee8718754968a.mjs": {
+      "description": "# debugId=6C7DA40D245FB6DB64756E2164756E21",
+      "tokens": 78,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/.codebuff/agents/a821bd0ece46ee8c8fbe91cb3d488671dba2e7be.mjs": {
+      "description": "# debugId=EBC81A7B34792EAF64756E2164756E21",
+      "tokens": 78,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/.codebuff/agents/eadef1542f8cf5d37bcfdf29b66a12f9192cc678.mjs": {
+      "description": "# debugId=DCC30B19E3A1512D64756E2164756E21",
+      "tokens": 78,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/.codebuff/agents/.agents/types/agent-definition.js": {
+      "description": "# debugId=EBC81A7B34792EAF64756E2164756E21",
+      "tokens": 83,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/.codebuff/agents/.agents/types/tools.js": {
+      "description": "# debugId=DCC30B19E3A1512D64756E2164756E21",
+      "tokens": 83,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/.codebuff/agents/.agents/types/util-types.js": {
+      "description": "# debugId=6C7DA40D245FB6DB64756E2164756E21",
+      "tokens": 83,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/.codex/skills/better-icons/SKILL.md": {
+      "description": "Better Icons",
+      "tokens": 606,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/.github/dependabot.yml": {
+      "description": "Dependabot configuration for happy-shared repository",
+      "tokens": 293,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/.github/PULL_REQUEST_TEMPLATE.md": {
+      "description": "Summary",
+      "tokens": 527,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/.github/workflows/bundle-size.yml": {
+      "description": "Bundle Size Tracking Workflow for Happy App",
+      "tokens": 2344,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/.github/workflows/codeql.yml": {
+      "description": "For most projects, this workflow file will not need changing; you simply need",
+      "tokens": 1353,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/.github/workflows/mutation-testing.yml": {
+      "description": "Mutation Testing Workflow for Happy Server Workers",
+      "tokens": 2038,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/.github/workflows/shared-types-validation.yml": {
+      "description": "Shared Types Validation",
+      "tokens": 720,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/.remember/tmp/save-session.pid": {
+      "description": "",
+      "tokens": 2,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/.dev.vars.example": {
+      "description": "Happy Admin API - Local Development Variables",
+      "tokens": 129,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/.gitignore": {
+      "description": "Git ignore rules",
+      "tokens": 56,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/CLAUDE.md": {
+      "description": "Happy Admin API - Development Guidelines",
+      "tokens": 3256,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/oxlint.json": {
+      "description": "",
+      "tokens": 125,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/package.json": {
+      "description": "Node.js package manifest",
+      "tokens": 677,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/tsconfig.json": {
+      "description": "TypeScript configuration",
+      "tokens": 214,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/vitest.config.ts": {
+      "description": "Vitest test configuration",
+      "tokens": 58,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/wrangler.toml": {
+      "description": "",
+      "tokens": 940,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/.github/workflows/ci.yml": {
+      "description": "CI workflow for happy-admin-api",
+      "tokens": 656,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/.github/workflows/deploy.yml": {
+      "description": "CI: Deploy Admin API",
+      "tokens": 1773,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/docs/ANALYTICS-SETUP.md": {
+      "description": "Analytics Engine Setup Guide",
+      "tokens": 1765,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/migrations/0001_better_auth_init.sql": {
+      "description": "Better-Auth Initial Schema for D1",
+      "tokens": 579,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/migrations/0002_add_user_role.sql": {
+      "description": "Migration: Add role column for admin authorization",
+      "tokens": 300,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/migrations/0003_admin_audit_logs.sql": {
+      "description": "Migration: Add admin audit logs table",
+      "tokens": 381,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/src/auth.ts": {
+      "description": "Better-Auth configuration factory for Cloudflare Workers",
+      "tokens": 1104,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/src/env.ts": {
+      "description": "Cloudflare Secrets Store secret binding type",
+      "tokens": 794,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/src/index.ts": {
+      "description": "Application version (should match package.json)",
+      "tokens": 3253,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/src/db/schema.ts": {
+      "description": "App Sessions - Work sessions with encrypted state",
+      "tokens": 3090,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/src/lib/analytics-query.ts": {
+      "description": "Analytics Query Builder - SQL Injection Prevention",
+      "tokens": 3720,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/src/lib/constants.ts": {
+      "description": "Time Constants",
+      "tokens": 1010,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/src/lib/__tests__/analytics-query.test.ts": {
+      "description": "Security Unit Tests for Analytics Query Builder",
+      "tokens": 4613,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/src/middleware/auth.ts": {
+      "description": "Authentication middleware for protected routes",
+      "tokens": 1653,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/src/middleware/bodySize.ts": {
+      "description": "Body Size Limiting Middleware for Hono",
+      "tokens": 950,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/src/middleware/csrf.ts": {
+      "description": "CSRF (Cross-Site Request Forgery) Protection Middleware",
+      "tokens": 928,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/src/middleware/rateLimit.ts": {
+      "description": "Rate Limiting Middleware for Hono (KV-based)",
+      "tokens": 2536,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/src/middleware/requestId.ts": {
+      "description": "Request ID Middleware",
+      "tokens": 524,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/src/middleware/securityHeaders.ts": {
+      "description": "Content Security Policy directives for the admin API",
+      "tokens": 835,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/src/middleware/__tests__/adminAuth.test.ts": {
+      "description": "Authorization Unit Tests for Admin Auth Middleware",
+      "tokens": 5018,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/src/middleware/__tests__/csrf.test.ts": {
+      "description": "CSRF Protection Unit Tests",
+      "tokens": 4348,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/src/middleware/__tests__/rateLimit.test.ts": {
+      "description": "Rate Limiting Middleware Unit Tests",
+      "tokens": 6478,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/src/routes/admin.ts": {
+      "description": "Admin User Management API Routes",
+      "tokens": 4526,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/src/routes/auth.ts": {
+      "description": "Authentication routes powered by Better-Auth",
+      "tokens": 307,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/src/routes/metrics.ts": {
+      "description": "Metrics API routes for Analytics Engine data",
+      "tokens": 19824,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/src/routes/__tests__/admin.test.ts": {
+      "description": "Unit Tests for Admin User Management API Routes",
+      "tokens": 9384,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/api/src/scheduled/auditLogCleanup.ts": {
+      "description": "Audit Log Cleanup Handler (HAP-865)",
+      "tokens": 584,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/.dev.vars.example": {
+      "description": "Happy Admin - Local Development Environment Variables",
+      "tokens": 353,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/.gitignore": {
+      "description": "Git ignore rules",
+      "tokens": 95,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/auth-schema.ts": {
+      "description": "Exports users, sessions, accounts, verifications + 3 more",
+      "tokens": 1036,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/CLAUDE.md": {
+      "description": "Happy Admin - Development Guidelines",
+      "tokens": 3895,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/oxlint.json": {
+      "description": "",
+      "tokens": 126,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/package.json": {
+      "description": "Node.js package manifest",
+      "tokens": 933,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/playwright.config.ts": {
+      "description": "Playwright test configuration",
+      "tokens": 1386,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/postcss.config.js": {
+      "description": "PostCSS configuration",
+      "tokens": 30,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/tailwind.config.js": {
+      "description": "Tailwind CSS configuration",
+      "tokens": 201,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/tsconfig.json": {
+      "description": "TypeScript configuration",
+      "tokens": 445,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/vite.config.ts": {
+      "description": "Vite build configuration",
+      "tokens": 781,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/wrangler.toml": {
+      "description": "",
+      "tokens": 575,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/.github/workflows/deploy.yml": {
+      "description": "CI: Deploy Admin Dashboard",
+      "tokens": 1484,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/.github/workflows/e2e.yml": {
+      "description": "CI: E2E Tests",
+      "tokens": 3341,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/docs/ANALYTICS-SCHEMA.md": {
+      "description": "Analytics Engine Schema Documentation",
+      "tokens": 1657,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/docs/E2E-TEST-SECRETS.md": {
+      "description": "E2E Test Environment Secrets Configuration",
+      "tokens": 1511,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/docs/TROUBLESHOOTING.md": {
+      "description": "Happy Admin Troubleshooting Guide",
+      "tokens": 1868,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/e2e/accessibility.spec.ts": {
+      "description": "Accessibility E2E Tests for Happy Admin Dashboard",
+      "tokens": 3729,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/e2e/auth.setup.ts": {
+      "description": "Authentication Setup for Playwright E2E Tests",
+      "tokens": 517,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/e2e/auth.spec.ts": {
+      "description": "Authentication E2E Tests for Happy Admin Dashboard",
+      "tokens": 2291,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/e2e/charts.spec.ts": {
+      "description": "Metrics Chart Interaction E2E Tests for Happy Admin",
+      "tokens": 3370,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/e2e/dashboard.spec.ts": {
+      "description": "Dashboard Navigation E2E Tests for Happy Admin",
+      "tokens": 3480,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/e2e/visual.spec.ts": {
+      "description": "Visual Regression E2E Tests for Happy Admin Dashboard",
+      "tokens": 3058,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/migrations/0001_better_auth_init.sql": {
+      "description": "Better-Auth Initial Schema for D1",
+      "tokens": 579,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/shims-vue.d.ts": {
+      "description": "Vue SFC type declarations",
+      "tokens": 116,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/App.vue": {
+      "description": "Root App Component",
+      "tokens": 84,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/index.html": {
+      "description": "Happy Admin - Analytics Dashboard",
+      "tokens": 146,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/main.ts": {
+      "description": "Vue Router configuration",
+      "tokens": 662,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/style.css": {
+      "description": "Custom theme configuration for Tailwind CSS v4",
+      "tokens": 475,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/components/BundleSizeChart.vue": {
+      "description": "BundleSizeChart Component",
+      "tokens": 1232,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/components/BundleSizeLatest.vue": {
+      "description": "BundleSizeLatest Component",
+      "tokens": 1577,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/components/DateRangeSelector.vue": {
+      "description": "DateRangeSelector Component",
+      "tokens": 549,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/components/MetricsSummary.vue": {
+      "description": "MetricsSummary Component",
+      "tokens": 1772,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/components/MockDataBanner.vue": {
+      "description": "DataUnavailableBanner Component (HAP-872)",
+      "tokens": 1601,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/components/ModeDistribution.vue": {
+      "description": "ModeDistribution Component",
+      "tokens": 929,
+      "updatedAt": "2026-07-15T02:12:44.460Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/components/PerformanceTrends.vue": {
+      "description": "PerformanceTrends Component",
+      "tokens": 778,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/components/PlatformSelector.vue": {
+      "description": "PlatformSelector Component",
+      "tokens": 575,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/components/SyncMetricsChart.vue": {
+      "description": "SyncMetricsChart Component",
+      "tokens": 854,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/components/UnknownTypeBreakdown.vue": {
+      "description": "UnknownTypeBreakdown Component",
+      "tokens": 2084,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/components/ValidationSummary.vue": {
+      "description": "ValidationSummary Component",
+      "tokens": 2819,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/components/ValidationTrendsChart.vue": {
+      "description": "ValidationTrendsChart Component",
+      "tokens": 879,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/components/WebSocketSummary.vue": {
+      "description": "WebSocketSummary Component",
+      "tokens": 3813,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/components/app/LanguageSelector.vue": {
+      "description": "LanguageSelector Component",
+      "tokens": 577,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/composables/useAdminUsers.test.ts": {
+      "description": "Tests for useAdminUsers Composable",
+      "tokens": 2614,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/composables/useAdminUsers.ts": {
+      "description": "User type matching API response",
+      "tokens": 2347,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/composables/useAnalytics.test.ts": {
+      "description": "Tests for useAnalytics Composable",
+      "tokens": 3843,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/composables/useAnalytics.ts": {
+      "description": "useAnalytics Composable",
+      "tokens": 2349,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/composables/useBundleSize.test.ts": {
+      "description": "Tests for useBundleSize Composable",
+      "tokens": 2822,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/composables/useBundleSize.ts": {
+      "description": "useBundleSize Composable",
+      "tokens": 1256,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/composables/useMetrics.test.ts": {
+      "description": "Tests for useMetrics Composable",
+      "tokens": 3591,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/composables/useMetrics.ts": {
+      "description": "useMetrics Composable",
+      "tokens": 2385,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/composables/useTranslation.test.ts": {
+      "description": "Tests for useTranslation Composable",
+      "tokens": 1253,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/composables/useTranslation.ts": {
+      "description": "Translation composable wrapper for vue-i18n",
+      "tokens": 497,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/composables/useValidation.test.ts": {
+      "description": "Tests for useValidation Composable",
+      "tokens": 2973,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/composables/useValidation.ts": {
+      "description": "useValidation Composable",
+      "tokens": 1742,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/composables/useWebSocketMetrics.ts": {
+      "description": "useWebSocketMetrics Composable",
+      "tokens": 2348,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/lib/api.ts": {
+      "description": "API Client for Happy Admin Dashboard",
+      "tokens": 3378,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/lib/security.test.ts": {
+      "description": "Security Utilities Tests",
+      "tokens": 1930,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/lib/security.ts": {
+      "description": "Security Utilities for Happy Admin Dashboard",
+      "tokens": 1176,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/views/AdminUsers.vue": {
+      "description": "Admin Users View",
+      "tokens": 7554,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/views/Dashboard.vue": {
+      "description": "Dashboard View",
+      "tokens": 6528,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/app/views/Login.vue": {
+      "description": "Login View",
+      "tokens": 928,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/composables/useTranslation.ts": {
+      "description": "Re-export useTranslation from app/composables",
+      "tokens": 51,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/i18n/index.ts": {
+      "description": "Internationalization (i18n) configuration for Happy Admin",
+      "tokens": 813,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/i18n/locales/ca.ts": {
+      "description": "Catalan translations for Happy Admin Dashboard",
+      "tokens": 2471,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/i18n/locales/en.ts": {
+      "description": "English translations for Happy Admin Dashboard",
+      "tokens": 4068,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/i18n/locales/es.ts": {
+      "description": "Spanish translations for Happy Admin Dashboard",
+      "tokens": 2469,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/i18n/locales/pl.ts": {
+      "description": "Polish translations for Happy Admin Dashboard",
+      "tokens": 2398,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/i18n/locales/pt.ts": {
+      "description": "Portuguese translations for Happy Admin Dashboard",
+      "tokens": 2429,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/i18n/locales/ru.ts": {
+      "description": "Russian translations for Happy Admin Dashboard",
+      "tokens": 2412,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/i18n/locales/zh-Hans.ts": {
+      "description": "Chinese (Simplified) translations for Happy Admin Dashboard",
+      "tokens": 1910,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/worker/auth.ts": {
+      "description": "Better-Auth configuration factory for Cloudflare Workers",
+      "tokens": 602,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/worker/env.ts": {
+      "description": "Environment bindings interface for Cloudflare Workers",
+      "tokens": 532,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/worker/index.ts": {
+      "description": "Application version (should match package.json)",
+      "tokens": 1395,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/worker/types.d.ts": {
+      "description": "Type declarations for Cloudflare Workers static asset handling",
+      "tokens": 104,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/worker/middleware/auth.ts": {
+      "description": "Authentication middleware for protected routes",
+      "tokens": 823,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/worker/middleware/securityHeaders.ts": {
+      "description": "Content Security Policy directives for the admin dashboard SPA",
+      "tokens": 968,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/worker/routes/auth.ts": {
+      "description": "Authentication routes powered by Better-Auth",
+      "tokens": 307,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/src/worker/routes/metrics.ts": {
+      "description": "Metrics API routes for Analytics Engine data",
+      "tokens": 5814,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/admin/web/test/setup.ts": {
+      "description": "Vitest Setup File for Happy Admin Dashboard",
+      "tokens": 586,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/.gitattributes": {
+      "description": "Git attributes",
+      "tokens": 48,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/.gitignore": {
+      "description": "Git ignore rules",
+      "tokens": 179,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/.npmignore": {
+      "description": "Exclude unpacked binaries from npm package",
+      "tokens": 34,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/.release-it.json": {
+      "description": "",
+      "tokens": 129,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/.release-it.notes.js": {
+      "description": "Generate release notes using Claude Code by analyzing git commits",
+      "tokens": 1154,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/CHANGELOG.md": {
+      "description": "Change log",
+      "tokens": 402,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/CLAUDE.md": {
+      "description": "Happy CLI - Development Guidelines",
+      "tokens": 4906,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/knip.json": {
+      "description": "/*.ts\", \"scripts/**/*.{js,cjs,mjs}\"],",
+      "tokens": 196,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/oxlint.json": {
+      "description": "",
+      "tokens": 80,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/package.json": {
+      "description": "Node.js package manifest",
+      "tokens": 1564,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/pkgroll.config.js": {
+      "description": "",
+      "tokens": 39,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/README.md": {
+      "description": "Project documentation",
+      "tokens": 1499,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/roadmap.md": {
+      "description": "APi eeror?",
+      "tokens": 2514,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/stryker.config.mjs": {
+      "description": "Stryker Mutator Configuration",
+      "tokens": 1035,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/tsconfig.json": {
+      "description": "TypeScript configuration",
+      "tokens": 255,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/vitest.config.ts": {
+      "description": "Vitest test configuration",
+      "tokens": 574,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/vitest.stryker.config.ts": {
+      "description": "Vitest configuration for Stryker mutation testing",
+      "tokens": 372,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/.github/workflows/codeql.yml": {
+      "description": "For most projects, this workflow file will not need changing; you simply need",
+      "tokens": 1353,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/.github/workflows/dependency-review.yml": {
+      "description": "Dependency Review Action",
+      "tokens": 499,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/.github/workflows/devskim.yml": {
+      "description": "This workflow uses actions that are not certified by GitHub.",
+      "tokens": 232,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/.github/workflows/mutation-test.yml": {
+      "description": "CI: Mutation Testing",
+      "tokens": 330,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/.github/workflows/ossar.yml": {
+      "description": "This workflow uses actions that are not certified by GitHub.",
+      "tokens": 594,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/.github/workflows/osv-scanner.yml": {
+      "description": "This workflow uses actions that are not certified by GitHub.",
+      "tokens": 414,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/.github/workflows/smoke-test.yml": {
+      "description": "CI: Smoke Test",
+      "tokens": 1812,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/.serena/.gitignore": {
+      "description": "Git ignore rules",
+      "tokens": 2,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/.serena/project.yml": {
+      "description": "the name by which the project can be referenced within Serena",
+      "tokens": 2696,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/bin/happy.mjs": {
+      "description": "Check if we're already running with the flags",
+      "tokens": 295,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/scripts/claude_local_launcher.cjs": {
+      "description": "fs: immediateExit, writeMessage",
+      "tokens": 865,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/scripts/claude_remote_launcher.cjs": {
+      "description": "Intercept setTimeout for the Claude Code SDK",
+      "tokens": 164,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/scripts/claude_version_utils.cjs": {
+      "description": "Shared utilities for finding and resolving Claude Code CLI path",
+      "tokens": 4756,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/scripts/fix-mcp-imports.js": {
+      "description": "Post-build script to fix import issues in pkgroll output",
+      "tokens": 720,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/scripts/ripgrep_launcher.cjs": {
+      "description": "Ripgrep runner - executed as a subprocess to run the native module",
+      "tokens": 237,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/scripts/session_hook_forwarder.cjs": {
+      "description": "Session Hook Forwarder",
+      "tokens": 278,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/scripts/unpack-tools.cjs": {
+      "description": "Unpacks platform-specific binaries from compressed archives",
+      "tokens": 1355,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/configuration.test.ts": {
+      "description": "Tests for configuration module",
+      "tokens": 3089,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/configuration.ts": {
+      "description": "Global configuration for happy CLI",
+      "tokens": 1102,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/index.test.ts": {
+      "description": "Tests for CLI entry point (src/index.ts)",
+      "tokens": 2629,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/index.ts": {
+      "description": "CLI entry point for happy command",
+      "tokens": 1518,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/lib.ts": {
+      "description": "Library exports for slopus package",
+      "tokens": 128,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/persistence.test.ts": {
+      "description": "Tests for persistence atomic write functionality (HAP-114)",
+      "tokens": 6794,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/persistence.ts": {
+      "description": "Minimal persistence functions for happy CLI",
+      "tokens": 5244,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/projectPath.ts": {
+      "description": "Exports projectPath",
+      "tokens": 76,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/test-setup.ts": {
+      "description": "Test setup file for vitest",
+      "tokens": 251,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/acp/accumulator.test.ts": {
+      "description": "Tests for MessageAccumulator",
+      "tokens": 1257,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/acp/accumulator.ts": {
+      "description": "ACP Message Accumulator",
+      "tokens": 695,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/acp/auth.ts": {
+      "description": "ACP Authentication Flow",
+      "tokens": 1481,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/acp/capabilities.ts": {
+      "description": "ACP Agent Connection and Capability Querying",
+      "tokens": 1485,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/acp/extensions.test.ts": {
+      "description": "Tests for Happy ACP Extension Methods",
+      "tokens": 1092,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/acp/extensions.ts": {
+      "description": "Happy ACP Extension Methods",
+      "tokens": 2392,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/acp/index.ts": {
+      "description": "ACP (Agent Client Protocol) module for happy-cli",
+      "tokens": 1573,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/acp/initialization.test.ts": {
+      "description": "Unit tests for ACP initialization, capabilities, and authentication",
+      "tokens": 6053,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/acp/initialization.ts": {
+      "description": "ACP Initialization and Connection Handshake",
+      "tokens": 1988,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/acp/permissions.test.ts": {
+      "description": "Tests for PermissionPolicyStore and PermissionHandler",
+      "tokens": 5884,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/acp/permissions.ts": {
+      "description": "ACP Permission Handler and Policy Store",
+      "tokens": 4301,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/acp/prompt.test.ts": {
+      "description": "Tests for PromptHandler",
+      "tokens": 6565,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/acp/prompt.ts": {
+      "description": "ACP Prompt Handler",
+      "tokens": 3132,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/acp/registry.test.ts": {
+      "description": "Tests for ACP Agent Registry",
+      "tokens": 3766,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/acp/registry.ts": {
+      "description": "ACP Agent Registry",
+      "tokens": 4614,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/acp/sessions.test.ts": {
+      "description": "Unit tests for ACP SessionManager",
+      "tokens": 10612,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/acp/sessions.ts": {
+      "description": "ACP Session Lifecycle Management",
+      "tokens": 5738,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/acp/switcher.test.ts": {
+      "description": "Tests for ACP Agent Switcher",
+      "tokens": 1453,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/acp/switcher.ts": {
+      "description": "ACP Agent Switcher",
+      "tokens": 4157,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/acp/toolcalls.test.ts": {
+      "description": "Tests for ToolCallRegistry",
+      "tokens": 4139,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/acp/toolcalls.ts": {
+      "description": "ACP Tool Call Registry",
+      "tokens": 3278,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/acp/transport.test.ts": {
+      "description": "Unit tests for AcpTransport",
+      "tokens": 7595,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/acp/transport.ts": {
+      "description": "ACP Transport Layer",
+      "tokens": 3013,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/acp/types.ts": {
+      "description": "ACP Transport configuration and event types",
+      "tokens": 486,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/acp/updates.test.ts": {
+      "description": "Tests for UpdateRouter",
+      "tokens": 4709,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/acp/updates.ts": {
+      "description": "ACP Session Update Router",
+      "tokens": 2578,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/acp/resources/fs.test.ts": {
+      "description": "Tests for ACP client-side file system resource handlers",
+      "tokens": 1968,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/acp/resources/fs.ts": {
+      "description": "ACP client-side file system resource handlers",
+      "tokens": 1023,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/acp/resources/index.ts": {
+      "description": "ACP client-side resource handlers",
+      "tokens": 1009,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/acp/resources/terminal.test.ts": {
+      "description": "Tests for ACP client-side terminal resource handlers",
+      "tokens": 2228,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/acp/resources/terminal.ts": {
+      "description": "ACP client-side terminal resource handlers",
+      "tokens": 2647,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/agent/AgentBackend.ts": {
+      "description": "AgentBackend - Universal interface for AI agent backends",
+      "tokens": 1402,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/agent/AgentRegistry.test.ts": {
+      "description": "Unit tests for AgentRegistry",
+      "tokens": 1725,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/agent/AgentRegistry.ts": {
+      "description": "AgentRegistry - Registry for agent backend factories",
+      "tokens": 824,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/agent/index.ts": {
+      "description": "Agent Module - Universal agent backend abstraction",
+      "tokens": 296,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/agent/acp/AcpSdkBackend.test.ts": {
+      "description": "Unit tests for AcpSdkBackend MCP Integration",
+      "tokens": 4560,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/agent/acp/AcpSdkBackend.ts": {
+      "description": "AcpSdkBackend - Agent Client Protocol backend using official SDK",
+      "tokens": 16137,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/agent/acp/gemini.test.ts": {
+      "description": "Unit tests for Gemini Backend MCP Integration",
+      "tokens": 2948,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/agent/acp/gemini.ts": {
+      "description": "Gemini ACP Backend - Gemini CLI agent via ACP",
+      "tokens": 1889,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/agent/acp/index.ts": {
+      "description": "ACP Module - Agent Client Protocol implementations",
+      "tokens": 132,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/agent/acp/utils.ts": {
+      "description": "ACP Backend Utilities",
+      "tokens": 1444,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/api/api.ts": {
+      "description": "Request deduplicators for coalescing concurrent identical requests.",
+      "tokens": 5005,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/api/apiMachine.circuitBreaker.test.ts": {
+      "description": "Unit tests for ApiMachineClient circuit breaker logic",
+      "tokens": 7066,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/api/apiMachine.js": {
+      "description": "WebSocket client for machine/daemon communication with Happy server",
+      "tokens": 18073,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/api/apiMachine.revival.test.js": {
+      "description": "Unit tests for ApiMachineClient session revival logic",
+      "tokens": 15156,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/api/apiMachine.revival.test.ts": {
+      "description": "Unit tests for ApiMachineClient session revival logic",
+      "tokens": 11475,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/api/apiMachine.ts": {
+      "description": "WebSocket client for machine/daemon communication with Happy server",
+      "tokens": 15510,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/api/apiSession.acpCommand.test.ts": {
+      "description": "Unit tests for ApiSessionClient ACP session command handling (HAP-1072)",
+      "tokens": 5128,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/api/apiSession.kvSync.test.ts": {
+      "description": "Unit tests for ApiSessionClient KV settings sync (HAP-411)",
+      "tokens": 3339,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/api/apiSession.notification.test.ts": {
+      "description": "Unit tests for ApiSessionClient WebSocket connection notification logic",
+      "tokens": 4654,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/api/apiSession.test.ts": {
+      "description": "Unit tests for ApiSessionClient concurrent state update handling",
+      "tokens": 6810,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/api/apiSession.ts": {
+      "description": "ACP session command handler callback type.",
+      "tokens": 17403,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/api/contextNotifications.ts": {
+      "description": "Usage data structure from Claude API responses",
+      "tokens": 2292,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/api/encryption.js": {
+      "description": "Module-level counter for hybrid nonce generation.",
+      "tokens": 7997,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/api/encryption.test.ts": {
+      "description": "Declares secret",
+      "tokens": 5514,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/api/encryption.ts": {
+      "description": "Module-level counter for hybrid nonce generation.",
+      "tokens": 7580,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/api/HappyWebSocket.test.ts": {
+      "description": "Unit tests for HappyWebSocket",
+      "tokens": 6388,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/api/HappyWebSocket.ts": {
+      "description": "Native WebSocket client for Happy CLI",
+      "tokens": 9598,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/api/pricing.test.ts": {
+      "description": "Declares pricing",
+      "tokens": 1357,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/api/pricing.ts": {
+      "description": "Claude API Pricing Configuration and Cost Calculation",
+      "tokens": 1654,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/api/pushNotifications.ts": {
+      "description": "Fetch all push tokens for the authenticated user",
+      "tokens": 1978,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/api/socketUtils.js": {
+      "description": "WebSocket utility functions for the Happy CLI",
+      "tokens": 680,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/api/socketUtils.ts": {
+      "description": "WebSocket utility functions for the Happy CLI",
+      "tokens": 528,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/api/syncMetrics.ts": {
+      "description": "Sync Metrics Collection for ApiSessionClient",
+      "tokens": 3903,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/api/types.js": {
+      "description": "Machine metadata - static information (rarely changes)",
+      "tokens": 1084,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/api/types.test.ts": {
+      "description": "Tests for API type schemas - HAP-352",
+      "tokens": 2767,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/api/types.ts": {
+      "description": "Alias for ApiUpdateContainer",
+      "tokens": 4280,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/api/webAuth.ts": {
+      "description": "Generate a URL for web authentication",
+      "tokens": 134,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/api/rpc/RpcHandlerManager.js": {
+      "description": "Generic RPC handler manager for session and machine clients",
+      "tokens": 4784,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/api/rpc/RpcHandlerManager.test.ts": {
+      "description": "Tests for RpcHandlerManager error handling improvements",
+      "tokens": 2000,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/api/rpc/RpcHandlerManager.ts": {
+      "description": "Generic RPC handler manager for session and machine clients",
+      "tokens": 3917,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/api/rpc/types.js": {
+      "description": "Common RPC types and interfaces for both session and machine clients",
+      "tokens": 45,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/api/rpc/types.ts": {
+      "description": "Common RPC types and interfaces for both session and machine clients",
+      "tokens": 482,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/claudeLocal.test.ts": {
+      "description": "Tests for claudeLocal SIGKILL escalation",
+      "tokens": 2024,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/claudeLocal.ts": {
+      "description": "Path to temporary settings file with SessionStart hook (required for session tracking)",
+      "tokens": 3541,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/claudeLocalLauncher.ts": {
+      "description": "Launches Claude in local (interactive terminal) mode.",
+      "tokens": 2948,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/claudeRemote.ts": {
+      "description": "Path to temporary settings file with SessionStart hook (required for session tracking)",
+      "tokens": 2942,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/claudeRemoteLauncher.ts": {
+      "description": "Debounce interval for ready notifications to prevent notification spam",
+      "tokens": 7767,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/loop.ts": {
+      "description": "Result returned by launcher functions containing the exit reason and a Promise",
+      "tokens": 1732,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/registerKillSessionHandler.ts": {
+      "description": "Exports registerKillSessionHandler",
+      "tokens": 250,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/runClaude.test.ts": {
+      "description": "Tests for runClaude module",
+      "tokens": 2509,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/runClaude.ts": {
+      "description": "@ts-ignore",
+      "tokens": 6385,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/session.ts": {
+      "description": "Path to temporary settings file with SessionStart hook (required for session tracking)",
+      "tokens": 1896,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/types.test.ts": {
+      "description": "Unit tests for parseJsonWithContext utility",
+      "tokens": 3112,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/types.ts": {
+      "description": "Simplified schema that only validates fields actually used in the codebase",
+      "tokens": 1559,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/usageLimits.test.ts": {
+      "description": "Tests for usage limits fetcher",
+      "tokens": 3219,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/usageLimits.ts": {
+      "description": "Usage limits fetcher for Claude OAuth API",
+      "tokens": 2000,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/sdk/index.ts": {
+      "description": "Claude Code SDK integration for Happy CLI",
+      "tokens": 141,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/sdk/metadataExtractor.ts": {
+      "description": "SDK Metadata Extractor",
+      "tokens": 776,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/sdk/prompts.ts": {
+      "description": "Exports PLAN_FAKE_REJECT, PLAN_FAKE_RESTART",
+      "tokens": 63,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/sdk/query.test.ts": {
+      "description": "Tests for SDK query SIGKILL escalation",
+      "tokens": 6415,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/sdk/query.ts": {
+      "description": "Main query implementation for Claude Code SDK",
+      "tokens": 5618,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/sdk/stream.ts": {
+      "description": "Stream implementation for handling async message streams",
+      "tokens": 862,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/sdk/types.ts": {
+      "description": "Type definitions for Claude Code SDK integration",
+      "tokens": 1195,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/sdk/utils.ts": {
+      "description": "Utility functions for Claude Code SDK integration",
+      "tokens": 1913,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/utils/claudeCheckSession.test.ts": {
+      "description": "Tests for claudeCheckSession utility.",
+      "tokens": 3538,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/utils/claudeCheckSession.ts": {
+      "description": "Exports claudeCheckSession",
+      "tokens": 572,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/utils/claudeSettings.test.ts": {
+      "description": "Tests for Claude settings reading functionality",
+      "tokens": 962,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/utils/claudeSettings.ts": {
+      "description": "Utilities for reading Claude's settings.json configuration",
+      "tokens": 630,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/utils/generateHookSettings.ts": {
+      "description": "Generate temporary settings file with Claude hooks for session tracking",
+      "tokens": 647,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/utils/getToolDescriptor.ts": {
+      "description": "Exports getToolDescriptor",
+      "tokens": 124,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/utils/getToolName.ts": {
+      "description": "Converts tool names to human-readable format for UI display",
+      "tokens": 616,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/utils/OutgoingMessageQueue.test.ts": {
+      "description": "Mock logger",
+      "tokens": 13523,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/utils/OutgoingMessageQueue.ts": {
+      "description": "Outgoing Message Queue with strict ordering using incremental IDs",
+      "tokens": 3218,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/utils/path.test.ts": {
+      "description": "Declares workingDirectory",
+      "tokens": 514,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/utils/path.ts": {
+      "description": "Exports getProjectPath",
+      "tokens": 103,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/utils/permissionHandler.test.ts": {
+      "description": "Tests for PermissionHandler - Concurrent Permission Scenarios",
+      "tokens": 8086,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/utils/permissionHandler.ts": {
+      "description": "Permission Handler for canCallTool integration",
+      "tokens": 8160,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/utils/sdkToLogConverter.test.ts": {
+      "description": "Tests for SDK to Log converter",
+      "tokens": 3976,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/utils/sdkToLogConverter.ts": {
+      "description": "Converter from SDK message types to log format (RawJSONLines)",
+      "tokens": 3732,
+      "updatedAt": "2026-07-15T02:12:44.461Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/utils/sessionScanner.test.ts": {
+      "description": "Polling helper to replace fixed timeouts.",
+      "tokens": 2168,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/utils/sessionScanner.ts": {
+      "description": "Optional watcher configuration. Useful for tests to reduce debounce time.",
+      "tokens": 2615,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/utils/sessionScanner.watcher.test.ts": {
+      "description": "Watcher Lifecycle Tests for sessionScanner",
+      "tokens": 2640,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/utils/sessionValidation.test.ts": {
+      "description": "Helper to capture thrown errors for testing - avoids no-conditional-expect lint warnings",
+      "tokens": 3018,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/utils/sessionValidation.ts": {
+      "description": "UUID v4 regex pattern for validating session IDs.",
+      "tokens": 1707,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/utils/startHappyServer.ts": {
+      "description": "Happy MCP server",
+      "tokens": 1084,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/utils/startHookServer.ts": {
+      "description": "Dedicated HTTP server for receiving Claude session hooks",
+      "tokens": 1857,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/utils/systemPrompt.ts": {
+      "description": "Base system prompt shared across all configurations",
+      "tokens": 474,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/utils/__fixtures__/0-say-lol-session.jsonl": {
+      "description": "",
+      "tokens": 298,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/utils/__fixtures__/1-continue-run-ls-tool.jsonl": {
+      "description": "",
+      "tokens": 1106,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/utils/__fixtures__/duplicate-assistant-response-2.jsonl": {
+      "description": "",
+      "tokens": 9424,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/utils/__fixtures__/duplicate-assistant-response.jsonl": {
+      "description": "",
+      "tokens": 732,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/utils/__fixtures__/permission-prompt-aborted-with-interrupt.jsonl": {
+      "description": "",
+      "tokens": 871,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/utils/__fixtures__/task_non_sdk.jsonl": {
+      "description": "Declares checking",
+      "tokens": 8910,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/claude/utils/__fixtures__/task_sdk.jsonl": {
+      "description": "",
+      "tokens": 3384,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/codex/codexMcpClient.ts": {
+      "description": "Codex MCP Client - Simple wrapper for Codex tools",
+      "tokens": 3842,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/codex/runCodex.ts": {
+      "description": "Notify connected clients when Codex finishes processing and the queue is idle.",
+      "tokens": 10764,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/codex/types.ts": {
+      "description": "Type definitions for Codex MCP integration",
+      "tokens": 533,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/codex/__tests__/emitReadyIfIdle.test.ts": {
+      "description": "Declares sendReady",
+      "tokens": 477,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/codex/utils/diffProcessor.ts": {
+      "description": "Diff Processor - Handles turn_diff messages and tracks unified_diff changes",
+      "tokens": 815,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/codex/utils/permissionHandler.ts": {
+      "description": "Permission Handler for Codex tool approval integration",
+      "tokens": 2865,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/codex/utils/reasoningProcessor.ts": {
+      "description": "Reasoning Processor - Handles streaming reasoning deltas and identifies reasoning tools",
+      "tokens": 2434,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/commands/auth.ts": {
+      "description": "Exports handleAuthCommand",
+      "tokens": 2108,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/commands/codex.ts": {
+      "description": "Codex command handler",
+      "tokens": 384,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/commands/completion.ts": {
+      "description": "Shell Completion Script Generator",
+      "tokens": 4143,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/commands/connect.ts": {
+      "description": "Handle connect subcommand",
+      "tokens": 1255,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/commands/daemon.ts": {
+      "description": "Daemon command handler",
+      "tokens": 3335,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/commands/doctor.ts": {
+      "description": "Doctor command handler",
+      "tokens": 316,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/commands/gemini.ts": {
+      "description": "Gemini command handler",
+      "tokens": 1347,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/commands/logout.ts": {
+      "description": "Logout command handler (deprecated)",
+      "tokens": 207,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/commands/mcp.ts": {
+      "description": "MCP command handler",
+      "tokens": 237,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/commands/notify.ts": {
+      "description": "Notify command handler",
+      "tokens": 721,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/commands/registry.ts": {
+      "description": "Command Registry - Centralized command definitions for auto-generated help",
+      "tokens": 5950,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/commands/router.ts": {
+      "description": "Command Router",
+      "tokens": 1548,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/commands/connect/authenticateClaude.ts": {
+      "description": "Anthropic authentication helper",
+      "tokens": 2871,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/commands/connect/authenticateCodex.ts": {
+      "description": "Codex authentication helper",
+      "tokens": 2554,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/commands/connect/authenticateGemini.ts": {
+      "description": "Gemini/Google authentication helper",
+      "tokens": 2561,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/commands/connect/types.ts": {
+      "description": "Type definitions for Codex authentication",
+      "tokens": 155,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/daemon/CLAUDE.md": {
+      "description": "Happy CLI Daemon: Control Flow and Lifecycle",
+      "tokens": 3703,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/daemon/controlClient.ts": {
+      "description": "HTTP client helpers for daemon communication",
+      "tokens": 4294,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/daemon/controlServer.ts": {
+      "description": "HTTP control server for daemon management",
+      "tokens": 3913,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/daemon/daemon.integration.test.ts": {
+      "description": "Integration tests for daemon HTTP control system",
+      "tokens": 15504,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/daemon/doctor.ts": {
+      "description": "Daemon doctor utilities",
+      "tokens": 2755,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/daemon/install.ts": {
+      "description": "Exports install",
+      "tokens": 186,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/daemon/mcpSync.test.ts": {
+      "description": "Unit tests for MCP Config Sync during daemon heartbeat",
+      "tokens": 1694,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/daemon/memoryMonitor.ts": {
+      "description": "Memory pressure monitoring for daemon long-running sessions.",
+      "tokens": 1981,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/daemon/run.ts": {
+      "description": "Gets the project version from package.json with caching and file watching.",
+      "tokens": 14572,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/daemon/stoppedSessionsHistory.test.ts": {
+      "description": "Tests for stopped sessions history tracking",
+      "tokens": 1779,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/daemon/stoppedSessionsHistory.ts": {
+      "description": "Stopped Sessions History",
+      "tokens": 2045,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/daemon/types.ts": {
+      "description": "Daemon-specific types (not related to API/server communication)",
+      "tokens": 774,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/daemon/uninstall.ts": {
+      "description": "Exports uninstall",
+      "tokens": 191,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/daemon/mac/install.test.ts": {
+      "description": "Tests for macOS LaunchDaemon plist generation",
+      "tokens": 1773,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/daemon/mac/install.ts": {
+      "description": "Installation script for Happy daemon using macOS LaunchDaemons",
+      "tokens": 885,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/daemon/mac/uninstall.ts": {
+      "description": "Uninstallation script for Happy daemon LaunchDaemon",
+      "tokens": 515,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/gemini/constants.ts": {
+      "description": "Gemini Constants",
+      "tokens": 286,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/gemini/runGemini.ts": {
+      "description": "Gemini CLI Entry Point",
+      "tokens": 13078,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/gemini/types.ts": {
+      "description": "Gemini Types",
+      "tokens": 199,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/gemini/utils/config.ts": {
+      "description": "Gemini Configuration Utilities",
+      "tokens": 1928,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/gemini/utils/diffProcessor.ts": {
+      "description": "Diff Processor for Gemini - Handles file edit events and tracks unified_diff changes",
+      "tokens": 1559,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/gemini/utils/optionsParser.ts": {
+      "description": "Options Parser Utilities",
+      "tokens": 620,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/gemini/utils/permissionHandler.ts": {
+      "description": "Permission Handler for Gemini tool approval integration",
+      "tokens": 2706,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/gemini/utils/promptUtils.ts": {
+      "description": "Prompt Utilities",
+      "tokens": 143,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/gemini/utils/reasoningProcessor.ts": {
+      "description": "Reasoning Processor for Gemini - Handles agent_thought_chunk events",
+      "tokens": 2706,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/mcp/config.test.ts": {
+      "description": "Unit tests for MCP Config File Management",
+      "tokens": 7708,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/mcp/config.ts": {
+      "description": "MCP Configuration File Management",
+      "tokens": 3432,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/mcp/index.ts": {
+      "description": "MCP Subcommand Entry Point",
+      "tokens": 1519,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/mcp/types.test.ts": {
+      "description": "Unit tests for MCP Types and Config Schemas",
+      "tokens": 2863,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/mcp/types.ts": {
+      "description": "MCP (Model Context Protocol) Types and Config Schemas",
+      "tokens": 2111,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/mcp/validator.test.ts": {
+      "description": "Unit tests for MCP Server Validator",
+      "tokens": 5689,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/mcp/validator.ts": {
+      "description": "MCP Server Validator",
+      "tokens": 1428,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/mcp/commands/add.test.ts": {
+      "description": "Unit tests for MCP Add Command",
+      "tokens": 4018,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/mcp/commands/add.ts": {
+      "description": "MCP Add Command",
+      "tokens": 1630,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/mcp/commands/discover.ts": {
+      "description": "MCP Discover Command",
+      "tokens": 2808,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/mcp/commands/list.test.ts": {
+      "description": "Unit tests for MCP List Command",
+      "tokens": 4743,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/mcp/commands/list.ts": {
+      "description": "MCP List Command",
+      "tokens": 1867,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/mcp/commands/remove.test.ts": {
+      "description": "Unit tests for MCP Remove Command",
+      "tokens": 3731,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/mcp/commands/remove.ts": {
+      "description": "MCP Remove Command",
+      "tokens": 739,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/mcp/commands/toggle.ts": {
+      "description": "MCP Enable/Disable Commands",
+      "tokens": 1493,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/mcp/commands/tools.ts": {
+      "description": "MCP Tools Command",
+      "tokens": 712,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/mcp/commands/validate.ts": {
+      "description": "MCP Validate Command",
+      "tokens": 1966,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/modules/common/pathSecurity.js": {
+      "description": "Security utilities for RPC handlers.",
+      "tokens": 3778,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/modules/common/pathSecurity.test.ts": {
+      "description": "Tests for path security validation",
+      "tokens": 6444,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/modules/common/pathSecurity.ts": {
+      "description": "Security utilities for RPC handlers.",
+      "tokens": 3986,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/modules/common/registerCommonHandlers.js": {
+      "description": "Cleanup all running proxies. Call this when a session ends.",
+      "tokens": 9979,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/modules/common/registerCommonHandlers.ts": {
+      "description": "Map of command name to allowed subcommands.",
+      "tokens": 6969,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/modules/difftastic/index.test.ts": {
+      "description": "Tests for difftastic module",
+      "tokens": 668,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/modules/difftastic/index.ts": {
+      "description": "Low-level difftastic wrapper - just arguments in, string out",
+      "tokens": 529,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/modules/proxy/index.test.ts": {
+      "description": "Declares body",
+      "tokens": 1565,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/modules/proxy/index.ts": {
+      "description": "HTTP Proxy Module",
+      "tokens": 271,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/modules/proxy/startHTTPDirectProxy.ts": {
+      "description": "Represents a running HTTP proxy server with lifecycle management.",
+      "tokens": 1111,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/modules/ripgrep/index.test.ts": {
+      "description": "Tests for low-level ripgrep wrapper",
+      "tokens": 435,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/modules/ripgrep/index.ts": {
+      "description": "Low-level ripgrep wrapper - just arguments in, string out",
+      "tokens": 414,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/modules/watcher/awaitFileExist.ts": {
+      "description": "Exports awaitFileExist",
+      "tokens": 112,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/modules/watcher/startFileWatcher.test.ts": {
+      "description": "Declares abort",
+      "tokens": 2064,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/modules/watcher/startFileWatcher.ts": {
+      "description": "Type guard for Node.js system errors with error codes",
+      "tokens": 2148,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/parsers/cliArgs.test.ts": {
+      "description": "Declares result",
+      "tokens": 3199,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/parsers/cliArgs.ts": {
+      "description": "Schema for --happy-starting-mode argument values",
+      "tokens": 910,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/parsers/specialCommands.test.ts": {
+      "description": "Declares result",
+      "tokens": 872,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/parsers/specialCommands.ts": {
+      "description": "Parsers for special commands that require dedicated remote session handling",
+      "tokens": 502,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/telemetry/config.test.ts": {
+      "description": "Declares originalEnv",
+      "tokens": 998,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/telemetry/config.ts": {
+      "description": "Telemetry configuration loader with environment variable priority.",
+      "tokens": 897,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/telemetry/index.ts": {
+      "description": "Telemetry module for privacy-first error reporting and usage analytics.",
+      "tokens": 637,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/telemetry/init.test.ts": {
+      "description": "Tests for telemetry init module (HAP-939)",
+      "tokens": 3663,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/telemetry/init.ts": {
+      "description": "Telemetry initialization module.",
+      "tokens": 1552,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/telemetry/notice.test.ts": {
+      "description": "Tests for telemetry notice module (HAP-939)",
+      "tokens": 1783,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/telemetry/notice.ts": {
+      "description": "Telemetry opt-in notice for first-time users.",
+      "tokens": 638,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/telemetry/sender.test.ts": {
+      "description": "Tests for telemetry sender module (HAP-939)",
+      "tokens": 5859,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/telemetry/sender.ts": {
+      "description": "Telemetry sender for usage and performance metrics.",
+      "tokens": 2885,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/telemetry/sentry.test.ts": {
+      "description": "Tests for telemetry sentry module (HAP-939)",
+      "tokens": 3696,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/telemetry/sentry.ts": {
+      "description": "Sentry error reporting integration with privacy-first configuration.",
+      "tokens": 2531,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/telemetry/types.ts": {
+      "description": "Telemetry configuration types for privacy-first data collection.",
+      "tokens": 695,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/ui/auth.ts": {
+      "description": "Display authentication method selector and return user choice",
+      "tokens": 3384,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/ui/doctor.test.ts": {
+      "description": "Tests for Doctor command (HAP-939)",
+      "tokens": 3728,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/ui/doctor.ts": {
+      "description": "Doctor command implementation",
+      "tokens": 3867,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/ui/logger.test.ts": {
+      "description": "Tests for Logger directory creation resilience (HAP-129)",
+      "tokens": 31739,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/ui/logger.ts": {
+      "description": "Design decisions:",
+      "tokens": 12595,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/ui/messageFormatterInk.ts": {
+      "description": "Formats Claude SDK messages for Ink display",
+      "tokens": 2109,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/ui/qrcode.test.ts": {
+      "description": "Tests for the QR code utility",
+      "tokens": 438,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/ui/qrcode.ts": {
+      "description": "Display a QR code in the terminal for the given data.",
+      "tokens": 545,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/ui/ink/AuthSelector.tsx": {
+      "description": "AuthSelector — uses useState",
+      "tokens": 629,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/ui/ink/CodexDisplay.tsx": {
+      "description": "CodexDisplay — uses useEffect, useCallback",
+      "tokens": 1923,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/ui/ink/GeminiDisplay.tsx": {
+      "description": "GeminiDisplay - Ink UI component for Gemini agent",
+      "tokens": 2257,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/ui/ink/messageBuffer.ts": {
+      "description": "Update the last message of a specific type by appending content to it",
+      "tokens": 851,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/ui/ink/RemoteModeDisplay.tsx": {
+      "description": "RemoteModeDisplay — uses useEffect, useCallback",
+      "tokens": 3022,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/browser.test.ts": {
+      "description": "Tests for browser utility functions",
+      "tokens": 974,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/browser.ts": {
+      "description": "Attempts to open a URL in the default browser",
+      "tokens": 252,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/caffeinate.test.ts": {
+      "description": "Tests for caffeinate utility module (HAP-939)",
+      "tokens": 2134,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/caffeinate.ts": {
+      "description": "Caffeinate utility for preventing macOS from sleeping",
+      "tokens": 1581,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/checkForUpdates.test.ts": {
+      "description": "Tests for CLI version update checker (HAP-939)",
+      "tokens": 4030,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/checkForUpdates.ts": {
+      "description": "CLI version update checker",
+      "tokens": 1588,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/correlationId.ts": {
+      "description": "Correlation ID utility for distributed tracing.",
+      "tokens": 508,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/deepEqual.ts": {
+      "description": "Deep equality helper for comparing tool arguments",
+      "tokens": 153,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/deterministicJson.test.ts": {
+      "description": "Zustand store",
+      "tokens": 3842,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/deterministicJson.ts": {
+      "description": "Deterministic JSON utilities for consistent object serialization and hashing",
+      "tokens": 1709,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/errors.test.ts": {
+      "description": "Helper to capture thrown errors for testing - avoids no-conditional-expect lint warnings",
+      "tokens": 3952,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/errors.ts": {
+      "description": "Error utilities for safe error handling and standardized error management.",
+      "tokens": 2175,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/future.ts": {
+      "description": "Exports Future",
+      "tokens": 144,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/hmac_sha512.test.ts": {
+      "description": "Declares decodeHexString",
+      "tokens": 498,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/hmac_sha512.ts": {
+      "description": "Compute HMAC-SHA512 for given key and data",
+      "tokens": 120,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/lock.test.ts": {
+      "description": "Declares and",
+      "tokens": 26213,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/lock.ts": {
+      "description": "Custom error thrown when lock acquisition times out.",
+      "tokens": 1006,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/MessageQueue2.test.ts": {
+      "description": "Declares queue",
+      "tokens": 28580,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/MessageQueue2.ts": {
+      "description": "A mode-aware message queue that stores messages with their modes.",
+      "tokens": 3288,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/PushableAsyncIterable.test.ts": {
+      "description": "Tests for PushableAsyncIterable",
+      "tokens": 3688,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/PushableAsyncIterable.ts": {
+      "description": "PushableAsyncIterable - A generic async iterable that allows external pushing",
+      "tokens": 1141,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/requestDeduplication.test.ts": {
+      "description": "Declares dedup",
+      "tokens": 4645,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/requestDeduplication.ts": {
+      "description": "Request Deduplication Utility",
+      "tokens": 2233,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/retry.test.ts": {
+      "description": "Tests for retry utility functions",
+      "tokens": 2419,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/retry.ts": {
+      "description": "Retry utility for handling transient file system errors",
+      "tokens": 1396,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/spawnHappyCLI.ts": {
+      "description": "Cross-platform Happy CLI spawning utility",
+      "tokens": 1319,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/sync.test.ts": {
+      "description": "Tests for InvalidateSync class",
+      "tokens": 15030,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/sync.ts": {
+      "description": "Exports InvalidateSync",
+      "tokens": 630,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/time.test.ts": {
+      "description": "Unit tests for time utilities: delay(), exponentialBackoffDelay(), createBackoff()",
+      "tokens": 5394,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/time.ts": {
+      "description": "Exports delay, exponentialBackoffDelay, BackoffFunc, createBackoff",
+      "tokens": 886,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/trimIdent.test.ts": {
+      "description": "Tests for trimIdent utility function",
+      "tokens": 1092,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/trimIdent.ts": {
+      "description": "Exports trimIdent",
+      "tokens": 256,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/validateEnv.test.ts": {
+      "description": "Tests for environment variable validation (HAP-939)",
+      "tokens": 3904,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/validateEnv.ts": {
+      "description": "Environment variable validation for happy-cli",
+      "tokens": 2300,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/validators.test.ts": {
+      "description": "",
+      "tokens": 1708,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/validators.ts": {
+      "description": "Input validation utilities for CLI arguments and environment variables.",
+      "tokens": 1287,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/zodErrors.test.ts": {
+      "description": "Tests for Zod error formatting utilities",
+      "tokens": 2024,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/src/utils/zodErrors.ts": {
+      "description": "Zod error formatting utilities for user-friendly validation messages.",
+      "tokens": 1476,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/tools/archives/difftastic-LICENSE": {
+      "description": "",
+      "tokens": 287,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/tools/archives/ripgrep-LICENSE": {
+      "description": "",
+      "tokens": 34,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/tools/licenses/difftastic-LICENSE": {
+      "description": "",
+      "tokens": 287,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/cli/tools/licenses/ripgrep-LICENSE": {
+      "description": "",
+      "tokens": 34,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/macos/.gitignore": {
+      "description": "Git ignore rules",
+      "tokens": 728,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/macos/CLAUDE.md": {
+      "description": "Happy macOS - Development Guidelines",
+      "tokens": 3035,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/macos/ExportOptions.plist": {
+      "description": "",
+      "tokens": 371,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/macos/README.md": {
+      "description": "Project documentation",
+      "tokens": 1107,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/macos/.github/workflows/build-macos.yml": {
+      "description": "macOS CI/CD Workflow for Happy",
+      "tokens": 3510,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/macos/Happy/ContentView.swift": {
+      "description": "ContentView.swift",
+      "tokens": 1567,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/macos/Happy/HappyApp.swift": {
+      "description": "HappyApp.swift",
+      "tokens": 3074,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/macos/Happy/Info.plist": {
+      "description": "",
+      "tokens": 49,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/macos/Happy/Assets.xcassets/Contents.json": {
+      "description": "",
+      "tokens": 18,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/macos/Happy/Assets.xcassets/AccentColor.colorset/Contents.json": {
+      "description": "",
+      "tokens": 36,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/macos/Happy/Assets.xcassets/AppIcon.appiconset/Contents.json": {
+      "description": "",
+      "tokens": 259,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/macos/ci_scripts/ci_post_clone.sh": {
+      "description": "ci_post_clone.sh - Xcode Cloud Post-Clone Script",
+      "tokens": 576,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/macos/ci_scripts/ci_post_xcodebuild.sh": {
+      "description": "ci_post_xcodebuild.sh - Xcode Cloud Post-Build Script",
+      "tokens": 419,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/macos/ci_scripts/ci_pre_xcodebuild.sh": {
+      "description": "ci_pre_xcodebuild.sh - Xcode Cloud Pre-Build Script",
+      "tokens": 290,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    },
+    ".claude/worktrees/agent-a1836432794a897f1/apps/macos/docs/CI-CD-SETUP.md": {
+      "description": "macOS CI/CD Setup Guide",
+      "tokens": 1623,
+      "updatedAt": "2026-07-15T02:12:44.462Z",
+      "source": "md-import"
+    }
+  }
+}

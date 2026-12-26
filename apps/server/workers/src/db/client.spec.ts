@@ -14,7 +14,7 @@ vi.mock('drizzle-orm/d1', () => ({
     drizzle: vi.fn((d1, options) => ({
         _d1Instance: d1,
         _schema: options?.schema,
-        query: {},
+        _query: {},
         select: vi.fn(),
         insert: vi.fn(),
         update: vi.fn(),
@@ -53,7 +53,7 @@ describe('Database Client', () => {
 
             const db = getDb(mockD1);
 
-            expect(db.query).toBeDefined();
+            expect(db._query).toBeDefined();
             expect(db.select).toBeDefined();
             expect(db.insert).toBeDefined();
             expect(db.update).toBeDefined();

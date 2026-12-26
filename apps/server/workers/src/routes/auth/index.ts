@@ -224,7 +224,7 @@ authRoutes.openapi(directAuthRoute, async (c) => {
     const db = getDb(c.env.DB);
     const publicKeyHex = privacyKit.encodeHex(publicKeyBytes);
 
-    const existingAccount = await db.query.accounts.findFirst({
+    const existingAccount = await db._query.accounts.findFirst({
         where: (accounts, { eq }) => eq(accounts.publicKey, publicKeyHex),
     });
 
@@ -386,7 +386,7 @@ authRoutes.openapi(terminalAuthRequestRoute, async (c) => {
     const db = getDb(c.env.DB);
     const publicKeyHex = privacyKit.encodeHex(publicKeyBytes);
 
-    const existingRequest = await db.query.terminalAuthRequests.findFirst({
+    const existingRequest = await db._query.terminalAuthRequests.findFirst({
         where: (requests, { eq }) => eq(requests.publicKey, publicKeyHex),
     });
 
@@ -457,7 +457,7 @@ authRoutes.openapi(terminalAuthStatusRoute, async (c) => {
     const db = getDb(c.env.DB);
     const publicKeyHex = privacyKit.encodeHex(publicKeyBytes);
 
-    const authRequest = await db.query.terminalAuthRequests.findFirst({
+    const authRequest = await db._query.terminalAuthRequests.findFirst({
         where: (requests, { eq }) => eq(requests.publicKey, publicKeyHex),
     });
 
@@ -543,7 +543,7 @@ authRoutes.openapi(terminalAuthResponseRoute, async (c) => {
     const db = getDb(c.env.DB);
     const publicKeyHex = privacyKit.encodeHex(publicKeyBytes);
 
-    const authRequest = await db.query.terminalAuthRequests.findFirst({
+    const authRequest = await db._query.terminalAuthRequests.findFirst({
         where: (requests, { eq }) => eq(requests.publicKey, publicKeyHex),
     });
 
@@ -687,7 +687,7 @@ authRoutes.openapi(accountAuthRequestRoute, async (c) => {
     const db = getDb(c.env.DB);
     const publicKeyHex = privacyKit.encodeHex(publicKeyBytes);
 
-    const existingRequest = await db.query.accountAuthRequests.findFirst({
+    const existingRequest = await db._query.accountAuthRequests.findFirst({
         where: (requests, { eq }) => eq(requests.publicKey, publicKeyHex),
     });
 
@@ -785,7 +785,7 @@ authRoutes.openapi(accountAuthResponseRoute, async (c) => {
     const db = getDb(c.env.DB);
     const publicKeyHex = privacyKit.encodeHex(publicKeyBytes);
 
-    const authRequest = await db.query.accountAuthRequests.findFirst({
+    const authRequest = await db._query.accountAuthRequests.findFirst({
         where: (requests, { eq }) => eq(requests.publicKey, publicKeyHex),
     });
 

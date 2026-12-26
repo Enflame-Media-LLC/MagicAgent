@@ -12,7 +12,7 @@ const props = defineProps<{
 
 const { usage, modelId } = useContextValue();
 
-const cacheTokens = computed(() => usage.value?.cachedInputTokens ?? 0);
+const cacheTokens = computed(() => usage.value?.inputTokenDetails?.cacheReadTokens ?? 0);
 
 const cacheCostText = computed(() => {
   if (!modelId.value || !cacheTokens.value) return undefined;

@@ -6,7 +6,8 @@
     ],
     "globalPassThroughEnv": [
         "GITHUB_TOKEN",
-        "NPM_TOKEN"
+        "NPM_TOKEN",
+        "TMPDIR"
     ],
     "tasks": {
         "build": {

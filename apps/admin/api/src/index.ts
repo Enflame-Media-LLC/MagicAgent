@@ -13,7 +13,7 @@ import { requestIdMiddleware } from './middleware/requestId';
 import { securityHeadersMiddleware } from './middleware/securityHeaders';
 import { authRateLimitMiddleware, rateLimits } from './middleware/rateLimit';
 import { CORS_CONFIG, getAllowedOrigins } from './lib/constants';
-import { createSafeError, getErrorStatusCode } from '@happy/errors';
+import { createSafeError, getErrorStatusCode } from '@magic-agent/errors';
 import { cleanupExpiredAuditLogs } from './scheduled/auditLogCleanup';
 
 /**

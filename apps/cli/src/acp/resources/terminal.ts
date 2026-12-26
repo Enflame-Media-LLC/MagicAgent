@@ -21,8 +21,8 @@ import type {
     TerminalOutputResponse,
     WaitForTerminalExitRequest,
     WaitForTerminalExitResponse,
-    KillTerminalCommandRequest,
-    KillTerminalCommandResponse,
+    KillTerminalRequest,
+    KillTerminalResponse,
     ReleaseTerminalRequest,
     ReleaseTerminalResponse,
     TerminalExitStatus,
@@ -274,8 +274,8 @@ export function createTerminalHandlers(registry: TerminalRegistry) {
     }
 
     async function handleKillTerminal(
-        params: KillTerminalCommandRequest,
-    ): Promise<KillTerminalCommandResponse> {
+        params: KillTerminalRequest,
+    ): Promise<KillTerminalResponse> {
         const { terminalId } = params;
         registry.kill(terminalId);
         return {};

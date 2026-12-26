@@ -27,12 +27,12 @@
     "zod": "^3.0.0 || ^4.0.0"
   },
   "devDependencies": {
-    "quicktype": "^23.2.6",
-    "quicktype-core": "^23.2.6",
-    "tsdown": "^0.22.2",
-    "tsx": "^4.22.4",
-    "typescript": "^6.0.3",
-    "zod": "^4.4.3"
+    "quicktype": "^27.0.0",
+    "quicktype-core": "^27.0.0",
+    "tsdown": "^0.23.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "zod": "^4.6.7"
   },
   "scripts": {
     "preinstall": "node -e \"if(!process.env.INIT_CWD?.endsWith('/magicagent')){console.error('❌ Run yarn install from monorepo root');process.exit(1)}\"",

@@ -303,7 +303,7 @@ connectRoutes.openapi(githubOAuthCallbackRoute, async (c) => {
         );
 
         // Check if user account exists
-        const existingAccount = await db.query.accounts.findFirst({
+        const existingAccount = await db._query.accounts.findFirst({
             where: (accounts, { eq }) => eq(accounts.id, userId),
         });
 
@@ -313,7 +313,7 @@ connectRoutes.openapi(githubOAuthCallbackRoute, async (c) => {
         }
 
         // Check if this GitHub account is connected to another user
-        const existingGithubConnection = await db.query.accounts.findFirst({
+        const existingGithubConnection = await db._query.accounts.findFirst({
             where: (accounts, { eq, and, ne }) =>
                 and(eq(accounts.githubUserId, githubUserId), ne(accounts.id, userId)),
         });
@@ -330,7 +330,7 @@ connectRoutes.openapi(githubOAuthCallbackRoute, async (c) => {
         }
 
         // Upsert GitHubUser record
-        const existingGithubUser = await db.query.githubUsers.findFirst({
+        const existingGithubUser = await db._query.githubUsers.findFirst({
             where: (users, { eq }) => eq(users.id, githubUserId),
         });
 
@@ -699,7 +699,7 @@ connectRoutes.openapi(githubDisconnectRoute, async (c) => {
     const db = getDb(c.env.DB);
 
     // Step 1: Find user's GitHub connection
-    const account = await db.query.accounts.findFirst({
+    const account = await db._query.accounts.findFirst({
         where: (accounts, { eq }) => eq(accounts.id, userId),
     });
 
@@ -798,7 +798,7 @@ connectRoutes.openapi(registerAITokenRoute, async (c) => {
     );
 
     // Upsert service account token
-    const existing = await db.query.serviceAccountTokens.findFirst({
+    const existing = await db._query.serviceAccountTokens.findFirst({
         where: (tokens, { eq, and }) =>
             and(eq(tokens.accountId, userId), eq(tokens.vendor, vendor)),
     });
@@ -868,7 +868,7 @@ connectRoutes.openapi(getAITokenRoute, async (c) => {
     const { vendor } = c.req.valid('param');
     const db = getDb(c.env.DB);
 
-    const serviceToken = await db.query.serviceAccountTokens.findFirst({
+    const serviceToken = await db._query.serviceAccountTokens.findFirst({
         where: (tokens, { eq, and }) =>
             and(eq(tokens.accountId, userId), eq(tokens.vendor, vendor)),
     });
@@ -978,7 +978,7 @@ connectRoutes.openapi(listAITokensRoute, async (c) => {
     const userId = (c as unknown as Context<{ Bindings: Env; Variables: AuthVariables }>).get('userId');
     const db = getDb(c.env.DB);
 
-    const serviceTokens = await db.query.serviceAccountTokens.findMany({
+    const serviceTokens = await db._query.serviceAccountTokens.findMany({
         where: (tokens, { eq }) => eq(tokens.accountId, userId),
     });
 

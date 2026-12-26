@@ -17,7 +17,12 @@ const props = withDefaults(defineProps<FlowProps>(), {
 
 const emits = defineEmits<FlowEmits>();
 const slots = defineSlots<FlowSlots>();
-const forwarded = useForwardPropsEmits(props, emits);
+// Shallow-cast to keep TS7 from exhausting instantiation depth on the huge
+// vue-flow prop/emit generics; the result is only spread via v-bind.
+const forwarded = useForwardPropsEmits(
+  props as Record<string, unknown>,
+  emits as (name: string, ...args: unknown[]) => void,
+);
 </script>
 
 <template>

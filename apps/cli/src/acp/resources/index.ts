@@ -42,8 +42,8 @@ import type {
     TerminalOutputResponse,
     WaitForTerminalExitRequest,
     WaitForTerminalExitResponse,
-    KillTerminalCommandRequest,
-    KillTerminalCommandResponse,
+    KillTerminalRequest,
+    KillTerminalResponse,
     ReleaseTerminalRequest,
     ReleaseTerminalResponse,
 } from '@agentclientprotocol/sdk';
@@ -57,7 +57,7 @@ export interface AcpResourceHandlers {
     createTerminal: (params: CreateTerminalRequest) => Promise<CreateTerminalResponse>;
     terminalOutput: (params: TerminalOutputRequest) => Promise<TerminalOutputResponse>;
     waitForTerminalExit: (params: WaitForTerminalExitRequest) => Promise<WaitForTerminalExitResponse>;
-    killTerminal: (params: KillTerminalCommandRequest) => Promise<KillTerminalCommandResponse>;
+    killTerminal: (params: KillTerminalRequest) => Promise<KillTerminalResponse>;
     releaseTerminal: (params: ReleaseTerminalRequest) => Promise<ReleaseTerminalResponse>;
     releaseAllTerminals: () => void;
 }

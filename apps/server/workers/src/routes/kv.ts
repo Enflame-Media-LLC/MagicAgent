@@ -105,7 +105,7 @@ kvRoutes.openapi(getKVRoute, async (c) => {
     const db = getDb(c.env.DB);
 
     try {
-        const result = await db.query.userKVStores.findFirst({
+        const result = await db._query.userKVStores.findFirst({
             where: (kv, { eq, and }) =>
                 and(eq(kv.accountId, userId), eq(kv.key, key)),
         });
@@ -263,7 +263,7 @@ kvRoutes.openapi(bulkGetKVRoute, async (c) => {
         // Fetch all items for the user and filter to requested keys
         // Note: D1/SQLite doesn't support IN with dynamic arrays well, so we fetch all user's keys
         // and filter in memory for small key sets, or use individual queries for larger sets
-        const results = await db.query.userKVStores.findMany({
+        const results = await db._query.userKVStores.findMany({
             where: (kv, { eq }) => eq(kv.accountId, userId),
         });
 
@@ -349,7 +349,7 @@ kvRoutes.openapi(mutateKVRoute, async (c) => {
 
     try {
         // Fetch current state of all keys
-        const existingItems = await db.query.userKVStores.findMany({
+        const existingItems = await db._query.userKVStores.findMany({
             where: (kv, { eq }) => eq(kv.accountId, userId),
         });
 

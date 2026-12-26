@@ -153,7 +153,7 @@ artifactRoutes.openapi(getArtifactRoute, async (c) => {
     const { id } = c.req.valid('param');
     const db = getDb(c.env.DB);
 
-    const artifact = await db.query.artifacts.findFirst({
+    const artifact = await db._query.artifacts.findFirst({
         where: (artifacts, { eq, and }) =>
             and(eq(artifacts.id, id), eq(artifacts.accountId, userId)),
     });
@@ -231,7 +231,7 @@ artifactRoutes.openapi(createArtifactRoute, async (c) => {
     const db = getDb(c.env.DB);
 
     // Check if artifact already exists
-    const existingArtifact = await db.query.artifacts.findFirst({
+    const existingArtifact = await db._query.artifacts.findFirst({
         where: (artifacts, { eq }) => eq(artifacts.id, id),
     });
 
@@ -358,7 +358,7 @@ artifactRoutes.openapi(updateArtifactRoute, async (c) => {
     const db = getDb(c.env.DB);
 
     // Get current artifact for version check
-    const currentArtifact = await db.query.artifacts.findFirst({
+    const currentArtifact = await db._query.artifacts.findFirst({
         where: (artifacts, { eq, and }) =>
             and(eq(artifacts.id, id), eq(artifacts.accountId, userId)),
     });
@@ -503,7 +503,7 @@ artifactRoutes.openapi(deleteArtifactRoute, async (c) => {
     const db = getDb(c.env.DB);
 
     // Verify artifact exists and belongs to user
-    const artifact = await db.query.artifacts.findFirst({
+    const artifact = await db._query.artifacts.findFirst({
         where: (artifacts, { eq, and }) =>
             and(eq(artifacts.id, id), eq(artifacts.accountId, userId)),
     });

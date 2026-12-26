@@ -19,7 +19,7 @@ import { logger } from '@/ui/logger';
 /** Timeout for launchctl commands (30 seconds) */
 const LAUNCHCTL_TIMEOUT_MS = 30000;
 import os from 'os';
-import plist from 'plist';
+import * as plist from 'plist';
 
 const PLIST_LABEL = 'com.happy-cli.daemon';
 const PLIST_FILE = `/Library/LaunchDaemons/${PLIST_LABEL}.plist`;

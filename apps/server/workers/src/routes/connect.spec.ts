@@ -110,7 +110,7 @@ function createMockDb(options: {
     const { accounts = [], githubUsers = [], serviceAccountTokens = [] } = options;
 
     return {
-        query: {
+        _query: {
             accounts: {
                 findFirst: vi.fn(async (opts?: { where?: (acc: unknown, helpers: { eq: unknown; and?: unknown; ne?: unknown }) => unknown }) => {
                     if (!opts?.where) return accounts[0] || null;
@@ -491,7 +491,7 @@ describe('connect routes (HAP-909)', () => {
 
             // No account found
             const mockDb = createMockDb({ accounts: [] });
-            mockDb.query.accounts.findFirst = vi.fn().mockResolvedValue(null);
+            mockDb._query.accounts.findFirst = vi.fn().mockResolvedValue(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp({
@@ -541,7 +541,7 @@ describe('connect routes (HAP-909)', () => {
             };
 
             const mockDb = createMockDb({ accounts: [mockAccount] });
-            mockDb.query.accounts.findFirst = vi.fn()
+            mockDb._query.accounts.findFirst = vi.fn()
                 .mockResolvedValueOnce(mockAccount) // First call: find user account
                 .mockResolvedValueOnce(null); // Second call: check for existing GitHub connection
             vi.mocked(getDb).mockReturnValue(mockDb as never);
@@ -597,7 +597,7 @@ describe('connect routes (HAP-909)', () => {
             };
 
             const mockDb = createMockDb({ accounts: [mockAccount] });
-            mockDb.query.accounts.findFirst = vi.fn()
+            mockDb._query.accounts.findFirst = vi.fn()
                 .mockResolvedValueOnce(mockAccount)
                 .mockResolvedValueOnce(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
@@ -664,7 +664,7 @@ describe('connect routes (HAP-909)', () => {
             };
 
             const mockDb = createMockDb({ accounts: [mockAccount] });
-            mockDb.query.accounts.findFirst = vi.fn()
+            mockDb._query.accounts.findFirst = vi.fn()
                 .mockResolvedValueOnce(mockAccount) // User account
                 .mockResolvedValueOnce(existingConnection); // Existing connection
             vi.mocked(getDb).mockReturnValue(mockDb as never);
@@ -1161,7 +1161,7 @@ describe('connect routes (HAP-909)', () => {
 
         it('should return 404 when account not found', async () => {
             const mockDb = createMockDb({ accounts: [] });
-            mockDb.query.accounts.findFirst = vi.fn().mockResolvedValue(null);
+            mockDb._query.accounts.findFirst = vi.fn().mockResolvedValue(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -1222,7 +1222,7 @@ describe('connect routes (HAP-909)', () => {
 
         it('should register OpenAI token successfully', async () => {
             const mockDb = createMockDb();
-            mockDb.query.serviceAccountTokens.findFirst = vi.fn().mockResolvedValue(null);
+            mockDb._query.serviceAccountTokens.findFirst = vi.fn().mockResolvedValue(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
             vi.mocked(isEncryptionInitialized).mockReturnValue(false);
 
@@ -1244,7 +1244,7 @@ describe('connect routes (HAP-909)', () => {
 
         it('should register Anthropic token successfully', async () => {
             const mockDb = createMockDb();
-            mockDb.query.serviceAccountTokens.findFirst = vi.fn().mockResolvedValue(null);
+            mockDb._query.serviceAccountTokens.findFirst = vi.fn().mockResolvedValue(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
             vi.mocked(isEncryptionInitialized).mockReturnValue(true);
 
@@ -1264,7 +1264,7 @@ describe('connect routes (HAP-909)', () => {
 
         it('should register Gemini token successfully', async () => {
             const mockDb = createMockDb();
-            mockDb.query.serviceAccountTokens.findFirst = vi.fn().mockResolvedValue(null);
+            mockDb._query.serviceAccountTokens.findFirst = vi.fn().mockResolvedValue(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
             vi.mocked(isEncryptionInitialized).mockReturnValue(true);
 
@@ -1313,7 +1313,7 @@ describe('connect routes (HAP-909)', () => {
 
         it('should use correct encryption path for token', async () => {
             const mockDb = createMockDb();
-            mockDb.query.serviceAccountTokens.findFirst = vi.fn().mockResolvedValue(null);
+            mockDb._query.serviceAccountTokens.findFirst = vi.fn().mockResolvedValue(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
             vi.mocked(isEncryptionInitialized).mockReturnValue(true);
 
@@ -1340,7 +1340,7 @@ describe('connect routes (HAP-909)', () => {
 
         it('should return null when no token exists', async () => {
             const mockDb = createMockDb();
-            mockDb.query.serviceAccountTokens.findFirst = vi.fn().mockResolvedValue(null);
+            mockDb._query.serviceAccountTokens.findFirst = vi.fn().mockResolvedValue(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -1627,7 +1627,7 @@ describe('connect routes (HAP-909)', () => {
             };
 
             const mockDb = createMockDb({ accounts: [mockAccount] });
-            mockDb.query.accounts.findFirst = vi.fn()
+            mockDb._query.accounts.findFirst = vi.fn()
                 .mockResolvedValueOnce(mockAccount)
                 .mockResolvedValueOnce(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
@@ -1700,7 +1700,7 @@ describe('connect routes (HAP-909)', () => {
             };
 
             const mockDb = createMockDb({ accounts: [mockAccount] });
-            mockDb.query.accounts.findFirst = vi.fn()
+            mockDb._query.accounts.findFirst = vi.fn()
                 .mockResolvedValueOnce(mockAccount)
                 .mockResolvedValueOnce(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
@@ -1803,7 +1803,7 @@ describe('connect routes (HAP-909)', () => {
 
         it('should handle encryption already initialized', async () => {
             const mockDb = createMockDb();
-            mockDb.query.serviceAccountTokens.findFirst = vi.fn().mockResolvedValue(null);
+            mockDb._query.serviceAccountTokens.findFirst = vi.fn().mockResolvedValue(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
             vi.mocked(isEncryptionInitialized).mockReturnValue(true); // Already initialized
 
@@ -2032,7 +2032,7 @@ describe('connect routes (HAP-909)', () => {
                 });
 
             const mockDb = createMockDb({ accounts: [] });
-            mockDb.query.accounts.findFirst = vi.fn().mockResolvedValue(null);
+            mockDb._query.accounts.findFirst = vi.fn().mockResolvedValue(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp({
@@ -2260,7 +2260,7 @@ describe('connect routes (HAP-909)', () => {
 
         it('should verify complete success response for AI token registration', async () => {
             const mockDb = createMockDb();
-            mockDb.query.serviceAccountTokens.findFirst = vi.fn().mockResolvedValue(null);
+            mockDb._query.serviceAccountTokens.findFirst = vi.fn().mockResolvedValue(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
             vi.mocked(isEncryptionInitialized).mockReturnValue(true);
 
@@ -2329,7 +2329,7 @@ describe('connect routes (HAP-909)', () => {
 
         it('should verify null token response structure', async () => {
             const mockDb = createMockDb();
-            mockDb.query.serviceAccountTokens.findFirst = vi.fn().mockResolvedValue(null);
+            mockDb._query.serviceAccountTokens.findFirst = vi.fn().mockResolvedValue(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp();
@@ -2641,7 +2641,7 @@ describe('connect routes (HAP-909)', () => {
 
             // Case: existingAccount is null
             const mockDb = createMockDb({ accounts: [] });
-            mockDb.query.accounts.findFirst = vi.fn().mockResolvedValue(null);
+            mockDb._query.accounts.findFirst = vi.fn().mockResolvedValue(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp({
@@ -2746,7 +2746,7 @@ describe('connect routes (HAP-909)', () => {
             // Case 1: serviceToken not found
             {
                 const mockDb = createMockDb();
-                mockDb.query.serviceAccountTokens.findFirst = vi.fn().mockResolvedValue(null);
+                mockDb._query.serviceAccountTokens.findFirst = vi.fn().mockResolvedValue(null);
                 vi.mocked(getDb).mockReturnValue(mockDb as never);
 
                 const { app, env } = createTestApp();
@@ -2792,7 +2792,7 @@ describe('connect routes (HAP-909)', () => {
             // Case 1: No existing token - should insert
             {
                 const mockDb = createMockDb();
-                mockDb.query.serviceAccountTokens.findFirst = vi.fn().mockResolvedValue(null);
+                mockDb._query.serviceAccountTokens.findFirst = vi.fn().mockResolvedValue(null);
                 vi.mocked(getDb).mockReturnValue(mockDb as never);
 
                 const { app, env } = createTestApp();
@@ -2835,7 +2835,7 @@ describe('connect routes (HAP-909)', () => {
 
         it('should handle isEncryptionInitialized check (true vs false)', async () => {
             const mockDb = createMockDb();
-            mockDb.query.serviceAccountTokens.findFirst = vi.fn().mockResolvedValue(null);
+            mockDb._query.serviceAccountTokens.findFirst = vi.fn().mockResolvedValue(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             // Case 1: Encryption not initialized - should call initEncryption
@@ -3183,7 +3183,7 @@ describe('connect routes (HAP-909)', () => {
             };
 
             const mockDb = createMockDb({ accounts: [mockAccount] });
-            mockDb.query.accounts.findFirst = vi.fn()
+            mockDb._query.accounts.findFirst = vi.fn()
                 .mockResolvedValueOnce(mockAccount)
                 .mockResolvedValueOnce(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
@@ -3258,7 +3258,7 @@ describe('connect routes (HAP-909)', () => {
             };
 
             const mockDb = createMockDb({ accounts: [mockAccount] });
-            mockDb.query.accounts.findFirst = vi.fn()
+            mockDb._query.accounts.findFirst = vi.fn()
                 .mockResolvedValueOnce(mockAccount)
                 .mockResolvedValueOnce(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
@@ -3346,10 +3346,10 @@ describe('connect routes (HAP-909)', () => {
                 accounts: [mockAccount],
                 githubUsers: [existingGithubUser],
             });
-            mockDb.query.accounts.findFirst = vi.fn()
+            mockDb._query.accounts.findFirst = vi.fn()
                 .mockResolvedValueOnce(mockAccount)
                 .mockResolvedValueOnce(null);
-            mockDb.query.githubUsers.findFirst = vi.fn().mockResolvedValue(existingGithubUser);
+            mockDb._query.githubUsers.findFirst = vi.fn().mockResolvedValue(existingGithubUser);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp({
@@ -3426,10 +3426,10 @@ describe('connect routes (HAP-909)', () => {
                 accounts: [mockAccount],
                 githubUsers: [], // No existing GitHub user
             });
-            mockDb.query.accounts.findFirst = vi.fn()
+            mockDb._query.accounts.findFirst = vi.fn()
                 .mockResolvedValueOnce(mockAccount)
                 .mockResolvedValueOnce(null);
-            mockDb.query.githubUsers.findFirst = vi.fn().mockResolvedValue(null);
+            mockDb._query.githubUsers.findFirst = vi.fn().mockResolvedValue(null);
             vi.mocked(getDb).mockReturnValue(mockDb as never);
 
             const { app, env } = createTestApp({

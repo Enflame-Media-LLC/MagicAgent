@@ -857,7 +857,7 @@ describe('Access Key Routes with Drizzle Mocking', () => {
 
             // Override update to return empty, and query.accessKeys.findFirst to return undefined
             const originalUpdate = drizzleMock.mockDb.update;
-            const originalFindFirst = drizzleMock.mockDb.query.accessKeys.findFirst;
+            const originalFindFirst = drizzleMock.mockDb._query.accessKeys.findFirst;
 
             drizzleMock.mockDb.update = vi.fn(() => ({
                 set: vi.fn(() => ({
@@ -869,7 +869,7 @@ describe('Access Key Routes with Drizzle Mocking', () => {
 
             // After the first check passes, the re-fetch in the race condition handler returns undefined
             let findFirstCallCount = 0;
-            drizzleMock.mockDb.query.accessKeys.findFirst = vi.fn(async () => {
+            drizzleMock.mockDb._query.accessKeys.findFirst = vi.fn(async () => {
                 findFirstCallCount++;
                 if (findFirstCallCount === 1) {
                     // First call - version check - return the access key
@@ -899,7 +899,7 @@ describe('Access Key Routes with Drizzle Mocking', () => {
 
             // Restore original mocks
             drizzleMock.mockDb.update = originalUpdate;
-            drizzleMock.mockDb.query.accessKeys.findFirst = originalFindFirst;
+            drizzleMock.mockDb._query.accessKeys.findFirst = originalFindFirst;
         });
     });
 

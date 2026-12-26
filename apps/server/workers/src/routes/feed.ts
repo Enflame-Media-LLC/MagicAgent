@@ -142,7 +142,7 @@ feedRoutes.openapi(getFeedRoute, async (c) => {
 
     if (afterCounter !== null) {
         // Get newer items (ascending order, then reverse for consistent newest-first output)
-        items = await db.query.userFeedItems.findMany({
+        items = await db._query.userFeedItems.findMany({
             where: (feed, { eq, and, gt }) =>
                 and(eq(feed.userId, userId), gt(feed.counter, afterCounter)),
             orderBy: (feed, { asc }) => [asc(feed.counter)],
@@ -152,7 +152,7 @@ feedRoutes.openapi(getFeedRoute, async (c) => {
         items.reverse();
     } else if (beforeCounter !== null) {
         // Get older items (descending order)
-        items = await db.query.userFeedItems.findMany({
+        items = await db._query.userFeedItems.findMany({
             where: (feed, { eq, and, lt }) =>
                 and(eq(feed.userId, userId), lt(feed.counter, beforeCounter)),
             orderBy: (feed, { desc }) => [desc(feed.counter)],
@@ -160,7 +160,7 @@ feedRoutes.openapi(getFeedRoute, async (c) => {
         });
     } else {
         // Default: Get most recent items
-        items = await db.query.userFeedItems.findMany({
+        items = await db._query.userFeedItems.findMany({
             where: (feed, { eq }) => eq(feed.userId, userId),
             orderBy: (feed, { desc }) => [desc(feed.counter)],
             limit: limit + 1, // +1 to check for more

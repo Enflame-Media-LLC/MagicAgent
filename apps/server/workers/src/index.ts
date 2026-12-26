@@ -552,7 +552,7 @@ export { app };
  * @see HAP-452 for token blacklist architecture
  * @see HAP-824 for invitation expiration implementation
  */
-async function scheduled(event: ScheduledEvent, env: Env, _ctx: ExecutionContext): Promise<void> {
+async function scheduled(event: ScheduledController, env: Env, _ctx: ExecutionContext): Promise<void> {
     console.log(`[Scheduled] Maintenance triggered at ${new Date(event.scheduledTime).toISOString()}`);
 
     // Set Sentry context for this scheduled job

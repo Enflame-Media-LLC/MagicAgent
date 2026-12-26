@@ -27,14 +27,6 @@ import {
  */
 type DataUnavailableReason = 'not_configured' | 'empty_dataset' | 'query_failed';
 
-/**
- * HAP-872: Data unavailable error response from API
- */
-interface DataUnavailableResponse {
-    error: string;
-    reason: DataUnavailableReason;
-    message: string;
-}
 
 /**
  * Analytics state interface

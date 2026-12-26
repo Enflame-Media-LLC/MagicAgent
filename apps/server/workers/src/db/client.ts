@@ -22,7 +22,7 @@ import { schema } from '@/db/schema';
  *         const db = getDb(env.DB);
  *
  *         // Use relational queries
- *         const accounts = await db.query.accounts.findMany({
+ *         const accounts = await db._query.accounts.findMany({
  *             with: {
  *                 sessions: true,
  *                 machines: true,

@@ -34,19 +34,20 @@
   "license": "MIT",
   "private": true,
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20260610.1",
+    "@cloudflare/workers-types": "^5.20261223.1",
     "@happy/lint-rules": "workspace:*",
-    "@types/node": "^25.9.2",
-    "oxlint": "^1.69.0",
-    "typescript": "^6.0.3",
-    "wrangler": "^4.99.0"
+    "@types/node": "^26.6.12",
+    "oxlint": "^1.99.0",
+    "typescript": "^7.1.2",
+    "wrangler": "^4.177.0"
   },
   "dependencies": {
-    "@hono/swagger-ui": "^0.6.1",
-    "@hono/zod-openapi": "^1.4.0",
-    "better-auth": "^1.6.16",
-    "drizzle-orm": "^1.0.0-rc.4-273829f",
-    "hono": "^4.12.25",
-    "zod": "^4.4.3"
+    "@hono/swagger-ui": "^0.6.5",
+    "@hono/zod-openapi": "^1.7.0",
+    "@magic-agent/errors": "workspace:*",
+    "better-auth": "^1.7.32",
+    "drizzle-orm": "^1.0.0-rc.5-ab785fc",
+    "hono": "^5.0.6",
+    "zod": "^4.6.7"
   }
 }

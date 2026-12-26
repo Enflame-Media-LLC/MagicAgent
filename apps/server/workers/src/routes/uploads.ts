@@ -291,7 +291,7 @@ uploadRoutes.openapi(uploadFileRoute, async (c) => {
 
         // Check for existing file with same reuseKey
         if (reuseKey) {
-            const existingFile = await db.query.uploadedFiles.findFirst({
+            const existingFile = await db._query.uploadedFiles.findFirst({
                 where: (files, { eq, and }) =>
                     and(
                         eq(files.accountId, userId),
@@ -463,7 +463,7 @@ uploadRoutes.openapi(getFileRoute, async (c) => {
     const r2 = createR2Storage(c.env.UPLOADS);
 
     // Get file from database
-    const file = await db.query.uploadedFiles.findFirst({
+    const file = await db._query.uploadedFiles.findFirst({
         where: (files, { eq, and }) =>
             and(eq(files.id, id), eq(files.accountId, userId)),
     });
@@ -550,7 +550,7 @@ uploadRoutes.openapi(downloadFileRoute, async (c) => {
     const r2 = createR2Storage(c.env.UPLOADS);
 
     // Get file from database
-    const file = await db.query.uploadedFiles.findFirst({
+    const file = await db._query.uploadedFiles.findFirst({
         where: (files, { eq, and }) =>
             and(eq(files.id, id), eq(files.accountId, userId)),
     });
@@ -624,7 +624,7 @@ uploadRoutes.openapi(deleteFileRoute, async (c) => {
     const r2 = createR2Storage(c.env.UPLOADS);
 
     // Get file from database
-    const file = await db.query.uploadedFiles.findFirst({
+    const file = await db._query.uploadedFiles.findFirst({
         where: (files, { eq, and }) =>
             and(eq(files.id, id), eq(files.accountId, userId)),
     });
@@ -741,7 +741,7 @@ uploadRoutes.openapi(uploadAvatarRoute, async (c) => {
         }
 
         // Delete existing avatar if any
-        const existingAvatar = await db.query.uploadedFiles.findFirst({
+        const existingAvatar = await db._query.uploadedFiles.findFirst({
             where: (files, { eq, and }) =>
                 and(
                     eq(files.accountId, userId),

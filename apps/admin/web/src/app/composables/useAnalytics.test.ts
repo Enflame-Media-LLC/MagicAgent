@@ -14,6 +14,16 @@ import { useAnalytics } from './useAnalytics';
 
 // Mock the API module
 vi.mock('../lib/api', () => ({
+    ApiError: class ApiError extends Error {
+        constructor(
+            message: string,
+            public status: number,
+            public statusText: string
+        ) {
+            super(message);
+            this.name = 'ApiError';
+        }
+    },
     fetchSummary: vi.fn(),
     fetchTimeseries: vi.fn(),
     fetchCacheHits: vi.fn(),

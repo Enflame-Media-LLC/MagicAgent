@@ -506,7 +506,7 @@ describe('Connect Routes with Drizzle Mocking', () => {
 
         it('should return 404 when no GitHub account is connected', async () => {
             // Mock: account exists but has no githubUserId
-            drizzleMock.mockDb.query.accounts.findFirst = vi.fn().mockResolvedValue({
+            drizzleMock.mockDb._query.accounts.findFirst = vi.fn().mockResolvedValue({
                 id: TEST_USER_ID,
                 githubUserId: null,
                 seq: 0,
@@ -522,7 +522,7 @@ describe('Connect Routes with Drizzle Mocking', () => {
         it('should return success when GitHub account is connected', async () => {
             // Mock: account exists with connected GitHub account
             const githubUserId = generateTestId('github');
-            drizzleMock.mockDb.query.accounts.findFirst = vi.fn().mockResolvedValue({
+            drizzleMock.mockDb._query.accounts.findFirst = vi.fn().mockResolvedValue({
                 id: TEST_USER_ID,
                 githubUserId,
                 seq: 5,
@@ -550,7 +550,7 @@ describe('Connect Routes with Drizzle Mocking', () => {
             const githubUserId2 = generateTestId('github2');
 
             // Mock for first user
-            drizzleMock.mockDb.query.accounts.findFirst = vi.fn()
+            drizzleMock.mockDb._query.accounts.findFirst = vi.fn()
                 .mockResolvedValueOnce({
                     id: TEST_USER_ID,
                     githubUserId: githubUserId1,
@@ -1051,7 +1051,7 @@ describe('Connect Routes with Drizzle Mocking', () => {
 
             it('should return exact "GitHub account not connected" error on disconnect', async () => {
                 // Mock: account exists but has no githubUserId
-                drizzleMock.mockDb.query.accounts.findFirst = vi.fn().mockResolvedValue({
+                drizzleMock.mockDb._query.accounts.findFirst = vi.fn().mockResolvedValue({
                     id: TEST_USER_ID,
                     githubUserId: null,
                     seq: 0,
@@ -1109,7 +1109,7 @@ describe('Connect Routes with Drizzle Mocking', () => {
         describe('GitHub Disconnect Success', () => {
             it('should return { success: true } with exact boolean on disconnect', async () => {
                 const githubUserId = generateTestId('github');
-                drizzleMock.mockDb.query.accounts.findFirst = vi.fn().mockResolvedValue({
+                drizzleMock.mockDb._query.accounts.findFirst = vi.fn().mockResolvedValue({
                     id: TEST_USER_ID,
                     githubUserId,
                     seq: 5,

@@ -89,7 +89,7 @@ async function getRelationshipStatus(
     fromUserId: string,
     toUserId: string
 ): Promise<RelationshipStatus> {
-    const relationship = await db.query.userRelationships.findFirst({
+    const relationship = await db._query.userRelationships.findFirst({
         where: (rels, { eq, and }) =>
             and(eq(rels.fromUserId, fromUserId), eq(rels.toUserId, toUserId)),
     });
@@ -137,7 +137,7 @@ async function relationshipSet(
     status: RelationshipStatus
 ): Promise<void> {
     const now = new Date();
-    const existingRelationship = await db.query.userRelationships.findFirst({
+    const existingRelationship = await db._query.userRelationships.findFirst({
         where: (rels, { eq: e, and: a }) =>
             a(e(rels.fromUserId, fromUserId), e(rels.toUserId, toUserId)),
     });
@@ -191,7 +191,7 @@ async function hasMutualFriend(
     targetId: string
 ): Promise<boolean> {
     // Get all friends of the requester (where status is 'friend')
-    const requesterFriends = await db.query.userRelationships.findMany({
+    const requesterFriends = await db._query.userRelationships.findMany({
         where: (rels, { eq, and }) =>
             and(eq(rels.fromUserId, requesterId), eq(rels.status, 'friend')),
         columns: { toUserId: true },
@@ -204,7 +204,7 @@ async function hasMutualFriend(
     const requesterFriendIds = requesterFriends.map((r) => r.toUserId);
 
     // Check if any of the requester's friends are also friends with the target
-    const mutualFriend = await db.query.userRelationships.findFirst({
+    const mutualFriend = await db._query.userRelationships.findFirst({
         where: (rels, { eq, and, inArray }) =>
             and(
                 eq(rels.fromUserId, targetId),
@@ -245,7 +245,7 @@ async function createFeedNotification(
     targetUid: string
 ): Promise<{ id: string; counter: number; createdAt: Date } | null> {
     // Get the user's current feedSeq
-    const user = await db.query.accounts.findFirst({
+    const user = await db._query.accounts.findFirst({
         where: (accts, { eq: e }) => e(accts.id, userId),
         columns: { feedSeq: true },
     });
@@ -260,7 +260,7 @@ async function createFeedNotification(
     const repeatKey = `${kind}_${targetUid}`;
 
     // Check if feed item with same repeatKey exists
-    const existingItem = await db.query.userFeedItems.findFirst({
+    const existingItem = await db._query.userFeedItems.findFirst({
         where: (items, { eq: e, and: a }) =>
             a(e(items.userId, userId), e(items.repeatKey, repeatKey)),
     });
@@ -377,7 +377,7 @@ userRoutes.openapi(searchUsersRoute, async (c) => {
 
     // Search for users by username prefix (case-insensitive)
     // SQLite LIKE is case-insensitive for ASCII characters by default
-    const users = await db.query.accounts.findMany({
+    const users = await db._query.accounts.findMany({
         where: (accounts, { like, ne, and, isNotNull }) =>
             and(
                 like(accounts.username, `${query}%`),
@@ -455,7 +455,7 @@ userRoutes.openapi(getUserRoute, async (c) => {
     const db = getDb(c.env.DB);
 
     // Fetch user
-    const user = await db.query.accounts.findFirst({
+    const user = await db._query.accounts.findFirst({
         where: (accounts, { eq }) => eq(accounts.id, id),
         columns: {
             id: true,
@@ -560,12 +560,12 @@ userRoutes.openapi(addFriendRoute, async (c) => {
     }
 
     // Fetch both users (include friendRequestPermission for target)
-    const currentUser = await db.query.accounts.findFirst({
+    const currentUser = await db._query.accounts.findFirst({
         where: (accts, { eq: e }) => e(accts.id, userId),
         columns: { id: true, firstName: true, lastName: true, username: true },
     });
 
-    const targetUser = await db.query.accounts.findFirst({
+    const targetUser = await db._query.accounts.findFirst({
         where: (accts, { eq: e }) => e(accts.id, targetUserId),
         columns: {
             id: true,
@@ -662,7 +662,7 @@ userRoutes.openapi(addFriendRoute, async (c) => {
         }
 
         // Check if we should send notification (respecting 24h cooldown)
-        const targetRelRecord = await db.query.userRelationships.findFirst({
+        const targetRelRecord = await db._query.userRelationships.findFirst({
             where: (rels, { eq: e, and: a }) =>
                 a(e(rels.fromUserId, targetUserId), e(rels.toUserId, userId)),
         });
@@ -774,12 +774,12 @@ userRoutes.openapi(removeFriendRoute, async (c) => {
     const db = getDb(c.env.DB);
 
     // Fetch both users
-    const currentUser = await db.query.accounts.findFirst({
+    const currentUser = await db._query.accounts.findFirst({
         where: (accts, { eq: e }) => e(accts.id, userId),
         columns: { id: true, firstName: true, lastName: true, username: true },
     });
 
-    const targetUser = await db.query.accounts.findFirst({
+    const targetUser = await db._query.accounts.findFirst({
         where: (accts, { eq: e }) => e(accts.id, targetUserId),
         columns: { id: true, firstName: true, lastName: true, username: true },
     });
@@ -878,7 +878,7 @@ userRoutes.openapi(listFriendsRoute, async (c) => {
     const db = getDb(c.env.DB);
 
     // Query all relationships where current user is fromUserId with friend, pending, or requested status
-    const relationships = await db.query.userRelationships.findMany({
+    const relationships = await db._query.userRelationships.findMany({
         where: (rels, { eq: e, and: a, inArray: inn }) =>
             a(
                 e(rels.fromUserId, userId),
@@ -943,7 +943,7 @@ userRoutes.openapi(getPrivacyRoute, async (c) => {
     const db = getDb(c.env.DB);
 
     // Fetch user's privacy settings
-    const user = await db.query.accounts.findFirst({
+    const user = await db._query.accounts.findFirst({
         where: (accts, { eq: e }) => e(accts.id, userId),
         columns: {
             showOnlineStatus: true,
@@ -1059,7 +1059,7 @@ userRoutes.openapi(updatePrivacyRoute, async (c) => {
         .where(eq(accounts.id, userId));
 
     // Fetch updated settings
-    const user = await db.query.accounts.findFirst({
+    const user = await db._query.accounts.findFirst({
         where: (accts, { eq: e }) => e(accts.id, userId),
         columns: {
             showOnlineStatus: true,

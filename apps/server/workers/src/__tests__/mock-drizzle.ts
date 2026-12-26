@@ -804,8 +804,8 @@ export function createMockDrizzle(config?: MockDrizzleConfig) {
 
     // Create the mock database client
     const mockDb = {
-        // Relational query API (db.query.tableName.findMany/findFirst)
-        query: queryMocks,
+        // Relational query API (db._query.tableName.findMany/findFirst)
+        _query: queryMocks,
 
         // Core insert API (db.insert(table).values(...).returning())
         insert: vi.fn((table: unknown) => {

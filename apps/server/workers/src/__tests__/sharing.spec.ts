@@ -1323,12 +1323,12 @@ describe('Sharing Routes (HAP-910)', () => {
         // - "should accept valid invitation and create share" (requires email match)
         it.skip('should return 409 when user already has access (requires relational query support)', async () => {
             // This test is skipped because the mock doesn't properly support
-            // db.query.accounts.findFirst({ with: { githubUser: true } })
+            // db._query.accounts.findFirst({ with: { githubUser: true } })
         });
 
         it.skip('should accept valid invitation and create share (requires relational query support)', async () => {
             // This test is skipped because the mock doesn't properly support
-            // db.query.accounts.findFirst({ with: { githubUser: true } })
+            // db._query.accounts.findFirst({ with: { githubUser: true } })
         });
 
         it('should handle rate limiting on accept endpoint', async () => {

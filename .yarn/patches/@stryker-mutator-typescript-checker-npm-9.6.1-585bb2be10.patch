@@ -1,0 +1,78 @@
+diff --git a/dist/src/fs/hybrid-file-system.js b/dist/src/fs/hybrid-file-system.js
+index 208caafe9302bc8c2236e369c0abd8b1cea74240..f50ba47afb5fbb137698d7c8ed5cb76e28d2e217 100644
+--- a/dist/src/fs/hybrid-file-system.js
++++ b/dist/src/fs/hybrid-file-system.js
+@@ -1,4 +1,4 @@
+-import ts from 'typescript';
++import ts from 'typescript6';
+ import { tokens, commonTokens } from '@stryker-mutator/api/plugin';
+ import { toPosixFileName } from '../tsconfig-helpers.js';
+ import { ScriptFile } from './script-file.js';
+diff --git a/dist/src/fs/script-file.js b/dist/src/fs/script-file.js
+index ce936a0d47df02a3e38a1777844a0069e6503fc2..3c06032ca20fcab714c77b120648aa0ab21a95db 100644
+--- a/dist/src/fs/script-file.js
++++ b/dist/src/fs/script-file.js
+@@ -1,4 +1,4 @@
+-import ts from 'typescript';
++import ts from 'typescript6';
+ export class ScriptFile {
+     content;
+     fileName;
+diff --git a/dist/src/tsconfig-helpers.js b/dist/src/tsconfig-helpers.js
+index 641a3bbcbc681671f01ce3e48705f53a801d41ae..217b624f352d39393a768c2c3fb52d117ab96532 100644
+--- a/dist/src/tsconfig-helpers.js
++++ b/dist/src/tsconfig-helpers.js
+@@ -1,5 +1,5 @@
+ import path from 'path';
+-import ts from 'typescript';
++import ts from 'typescript6';
+ import semver from 'semver';
+ // Override some compiler options that have to do with code quality. When mutating, we're not interested in the resulting code quality
+ // See https://github.com/stryker-mutator/stryker-js/issues/391 for more info
+diff --git a/dist/src/typescript-checker.js b/dist/src/typescript-checker.js
+index 70106973bcb149965ae3470354b903c841a83879..59466b6138a0d39a98218e36959e9f44b05ae10a 100644
+--- a/dist/src/typescript-checker.js
++++ b/dist/src/typescript-checker.js
+@@ -2,7 +2,7 @@
+ /* eslint-disable @typescript-eslint/no-base-to-string */
+ // TODO: Enable these rules again
+ import { EOL } from 'os';
+-import ts from 'typescript';
++import ts from 'typescript6';
+ import { CheckStatus } from '@stryker-mutator/api/check';
+ import { tokens, commonTokens, Scope, } from '@stryker-mutator/api/plugin';
+ import { split, strykerReportBugUrl } from '@stryker-mutator/util';
+diff --git a/dist/src/typescript-compiler.js b/dist/src/typescript-compiler.js
+index 94442d91770a1fb2d1bc5bb7317cab84677ad9b3..f4bf7a454dda28de5796a4db45a01e2583667a8d 100644
+--- a/dist/src/typescript-compiler.js
++++ b/dist/src/typescript-compiler.js
+@@ -1,5 +1,5 @@
+ import path from 'path';
+-import ts from 'typescript';
++import ts from 'typescript6';
+ import { propertyPath, Task } from '@stryker-mutator/util';
+ import { tokens, commonTokens } from '@stryker-mutator/api/plugin';
+ import { determineBuildModeEnabled, getSourceMappingURL, guardTSVersion, overrideOptions, retrieveReferencedProjects, toPosixFileName, } from './tsconfig-helpers.js';
+diff --git a/package.json b/package.json
+index 3948be7b43d57e36391eea8767320c64b2930a9c..99263c15e46de4d52ec5df1a33a25287177f2130 100644
+--- a/package.json
++++ b/package.json
+@@ -46,15 +46,15 @@
+   "dependencies": {
+     "@stryker-mutator/api": "9.6.1",
+     "@stryker-mutator/util": "9.6.1",
+-    "semver": "~7.7.0"
++    "semver": "~7.7.0",
++    "typescript6": "npm:typescript@^6.0.3"
+   },
+   "devDependencies": {
+     "@stryker-mutator/test-helpers": "9.6.1",
+     "@types/semver": "7.7.1"
+   },
+   "peerDependencies": {
+-    "@stryker-mutator/core": "9.6.1",
+-    "typescript": ">=3.6"
++    "@stryker-mutator/core": "9.6.1"
+   },
+   "gitHead": "e1abfbeb9a27dba8aac9ea019860241b0ca80ead"
+ }
